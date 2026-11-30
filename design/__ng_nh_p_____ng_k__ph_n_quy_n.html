@@ -1,0 +1,382 @@
+<!DOCTYPE html><html lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MedCare - Đăng nhập &amp; Đăng ký tài khoản</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-container": "#708cfd",
+            "on-primary-container": "#fafdff",
+            "on-secondary-container": "#00217a",
+            "surface-container-high": "#dce9ff",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#2d1600",
+            "surface-dim": "#cbdbf5",
+            "on-secondary-fixed": "#001453",
+            "background": "#f8f9ff",
+            "on-primary-fixed-variant": "#004e61",
+            "tertiary": "#894e00",
+            "secondary": "#3755c3",
+            "surface-variant": "#d3e4fe",
+            "outline-variant": "#bdc8ce",
+            "primary": "#00647c",
+            "inverse-on-surface": "#eaf1ff",
+            "tertiary-fixed-dim": "#ffb873",
+            "secondary-fixed": "#dde1ff",
+            "primary-fixed-dim": "#6cd3f7",
+            "on-surface": "#0b1c30",
+            "surface-tint": "#006780",
+            "on-primary-fixed": "#001f28",
+            "on-tertiary-container": "#fffbff",
+            "surface-container": "#e5eeff",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#213145",
+            "on-primary": "#ffffff",
+            "surface": "#f8f9ff",
+            "primary-container": "#007f9d",
+            "surface-bright": "#f8f9ff",
+            "on-secondary": "#ffffff",
+            "on-background": "#0b1c30",
+            "on-secondary-fixed-variant": "#173bab",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#3e484d",
+            "tertiary-fixed": "#ffdcbf",
+            "tertiary-container": "#a86516",
+            "primary-fixed": "#b7eaff",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-fixed-variant": "#6a3b00",
+            "inverse-primary": "#6cd3f7",
+            "surface-container-low": "#eff4ff",
+            "secondary-fixed-dim": "#b8c4ff",
+            "outline": "#6e797e"
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      overscroll-behavior: none;
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex items-center justify-center p-4 sm:p-6 lg:p-8">
+<!-- Main Split-Screen Card -->
+<main class="w-full max-w-6xl bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 border border-outline-variant/40">
+<!-- Left Column: MedCare Brand Introduction -->
+<section class="lg:col-span-5 bg-gradient-to-br from-primary via-primary to-primary-container text-on-primary p-8 lg:p-10 flex flex-col justify-between relative overflow-hidden">
+<!-- Subtle decorative background circles -->
+<div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-on-primary/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-primary-fixed/15 blur-2xl pointer-events-none"></div>
+<!-- Top: Logo & Title -->
+<div class="relative z-10 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-on-primary/15 backdrop-blur-md flex items-center justify-center border border-on-primary/20">
+<span class="material-symbols-outlined text-2xl text-primary-fixed">local_hospital</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display text-xl font-bold tracking-tight text-on-primary">MedCare</span>
+<span class="text-xs font-medium text-primary-fixed/90 tracking-wide uppercase">Hệ thống Y tế Thông minh</span>
+</div>
+</div>
+<div class="flex flex-col gap-3 mt-2">
+<h1 class="font-display text-2xl sm:text-3xl font-bold leading-tight text-on-primary">
+            Cổng Đặt lịch Khám &amp; Quản lý Phòng khám
+          </h1>
+<p class="text-sm text-on-primary/85 leading-relaxed">
+            Nền tảng kết nối trực tuyến giữa người bệnh và đội ngũ bác sĩ chuyên khoa, giúp tối ưu hóa quy trình tiếp nhận, khám chữa bệnh và theo dõi hồ sơ sức khỏe.
+          </p>
+</div>
+<!-- 4 Key Highlights -->
+<div class="flex flex-col gap-3.5 mt-2">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-on-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-lg text-primary-fixed">calendar_month</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-on-primary">Đặt lịch hẹn nhanh chóng</p>
+<p class="text-xs text-on-primary/75">Chủ động chọn khung giờ khám và bác sĩ chuyên khoa phù hợp.</p>
+</div>
+</div>
+<div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-on-primary/10 flex items-center justify-center shrink-0 mt-0.5"><span class="material-symbols-outlined text-lg text-primary-fixed">event_upcoming</span></div><div><p class="text-sm font-semibold text-on-primary">Tra cứu thông tin lịch hẹn</p><p class="text-xs text-on-primary/75">Quản lý thông suốt các phiên khám và điều phối tiếp nhận bệnh nhân.</p></div></div>
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-on-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-lg text-primary-fixed">sync_alt</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-on-primary">Điều phối phòng khám thời gian thực</p>
+<p class="text-xs text-on-primary/75">Đồng bộ lịch trực bác sĩ và luồng tiếp nhận bệnh nhân.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-on-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-lg text-primary-fixed">verified_user</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-on-primary">Bảo mật thông tin y tế</p>
+<p class="text-xs text-on-primary/75">Phân quyền chặt chẽ và mã hóa dữ liệu theo chuẩn y khoa.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom: Support Hotline -->
+<div class="relative z-10 mt-8 pt-6 border-t border-on-primary/15 flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-on-primary/15 flex items-center justify-center text-primary-fixed shrink-0">
+<span class="material-symbols-outlined text-xl">support_agent</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-on-primary/75">Tổng đài hỗ trợ &amp; CSKH</span>
+<span class="font-display text-lg font-bold tracking-wide text-on-primary">1900 6868</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-on-primary/15 text-xs font-semibold text-primary-fixed">Hỗ trợ 24/7</span>
+</div>
+</section>
+<!-- Right Column: Authentication Form Card -->
+<section class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between bg-surface-container-lowest">
+<div class="w-full max-w-xl mx-auto flex flex-col gap-6">
+<!-- Top Mode Tabs: Đăng nhập vs Đăng ký tài khoản mới -->
+<div class="flex border-b border-outline-variant/40">
+<button class="flex-1 pb-3.5 text-center font-display text-base font-bold text-primary border-b-2 border-primary transition-colors cursor-pointer" id="tabBtnLogin" onclick="switchAuthTab('login')" type="button">
+            Đăng nhập
+          </button>
+<button class="flex-1 pb-3.5 text-center font-display text-base font-semibold text-on-surface-variant hover:text-on-surface border-b-2 border-transparent transition-colors cursor-pointer" id="tabBtnRegister" onclick="switchAuthTab('register')" type="button">
+            Đăng ký tài khoản mới
+          </button>
+</div>
+<!-- ================= TAB 1: ĐĂNG NHẬP ================= -->
+<div class="flex flex-col gap-5" id="loginPanel">
+<!-- Segmented Control: PATIENT vs STAFF -->
+<div class="flex flex-col gap-2">
+<span class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Chọn phân hệ người dùng</span>
+<div class="grid grid-cols-2 p-1 rounded-xl bg-surface-container gap-1">
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all cursor-pointer" id="roleBtnPatient" onclick="switchLoginRole('patient')" type="button">
+<span class="material-symbols-outlined text-lg">personal_injury</span>
+<span>Người bệnh (PATIENT)</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-semibold bg-secondary text-on-secondary shadow-sm transition-all cursor-pointer" id="roleBtnStaff" onclick="switchLoginRole('staff')" type="button">
+<span class="material-symbols-outlined text-lg">medical_services</span>
+<span>Nhân viên y tế / Bác sĩ (STAFF)</span>
+</button>
+</div>
+</div>
+<!-- Login Form -->
+<form class="flex flex-col gap-4" id="loginForm" onsubmit="event.preventDefault();">
+<!-- Username -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="loginUsername">Tên đăng nhập (username)</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-xl">person</span>
+<input class="w-full h-11 pl-11 pr-4 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all" id="loginUsername" placeholder="Nhập tên đăng nhập" required="" type="text">
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="text-sm font-medium text-on-surface" for="loginPassword">Mật khẩu (password)</label>
+
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-xl">lock</span>
+<input class="w-full h-11 pl-11 pr-11 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all" id="loginPassword" placeholder="Nhập mật khẩu" required="" type="password">
+<button aria-label="Hiện hoặc ẩn mật khẩu" class="absolute right-3 text-on-surface-variant hover:text-on-surface transition-colors" onclick="togglePasswordVisibility('loginPassword', 'loginEyeIcon')" type="button">
+<span class="material-symbols-outlined text-xl" id="loginEyeIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember me -->
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary cursor-pointer" type="checkbox">
+<span class="text-sm text-on-surface-variant">Ghi nhớ đăng nhập</span>
+</label>
+</div>
+<!-- Primary CTA -->
+<button class="mt-2 w-full h-11 rounded-lg bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary text-sm font-semibold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer" id="loginSubmitBtn" type="submit">
+<span class="material-symbols-outlined text-xl">login</span>
+<span>Đăng nhập</span>
+</button>
+</form>
+<!-- Role-specific subtle info note -->
+<div class="p-3.5 rounded-xl bg-surface-container-low border border-surface-variant flex items-start gap-2.5" id="loginRoleNote"><span class="material-symbols-outlined text-secondary text-xl shrink-0">info</span><p class="text-xs text-on-surface-variant leading-relaxed">Tài khoản <strong>Nhân viên y tế / Bác sĩ (STAFF)</strong> được cấp phát nội bộ bởi quản trị viên để truy cập hệ thống điều hành phòng khám.</p></div>
+</div>
+<!-- ================= TAB 2: ĐĂNG KÝ TÀI KHOẢN MỚI ================= -->
+<div class="flex flex-col gap-5 hidden" id="registerPanel">
+<!-- Patient-only notice -->
+<div class="p-3 rounded-xl bg-primary-fixed/35 border border-primary/20 flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-xl shrink-0">verified</span>
+<span class="text-xs font-semibold text-on-primary-fixed-variant">
+              Chỉ dành cho Người bệnh tự đăng ký tài khoản
+            </span>
+</div>
+<!-- Register Form (7 required fields in 2-column grid) -->
+<form class="flex flex-col gap-4" id="registerForm" onsubmit="event.preventDefault();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- 1. Họ và tên (full_name) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regFullName">Họ và tên <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">badge</span>
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regFullName" name="full_name" placeholder="Nguyễn Văn An" required="" type="text">
+</div>
+</div>
+<!-- 2. Năm sinh (birth_year) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regBirthYear">Năm sinh <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">calendar_today</span>
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regBirthYear" max="2025" min="1900" name="birth_year" placeholder="1992" required="" type="number">
+</div>
+</div>
+<!-- 3. Số điện thoại (phone) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regPhone">Số điện thoại <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">call</span>
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regPhone" name="phone" placeholder="0912 345 678" required="" type="tel">
+</div>
+</div>
+<!-- 4. Email (email) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regEmail">Email <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">mail</span>
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regEmail" name="email" placeholder="nguyenvanan@example.com" required="" type="email">
+</div>
+</div>
+<!-- 5. Tên đăng nhập (username) - spans 2 columns on sm+ for clean balance -->
+<div class="flex flex-col gap-1.5 sm:col-span-2">
+<label class="text-sm font-medium text-on-surface" for="regUsername">Tên đăng nhập <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">person</span>
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regUsername" name="username" placeholder="Nhập tên đăng nhập (viết liền không dấu)" required="" type="text">
+</div>
+</div>
+<!-- 6. Mật khẩu (password) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regPassword">Mật khẩu <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">lock</span>
+<input class="w-full h-10 pl-10 pr-10 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regPassword" name="password" placeholder="Tối thiểu 8 ký tự" required="" type="password">
+<button aria-label="Hiện hoặc ẩn mật khẩu" class="absolute right-2.5 text-on-surface-variant hover:text-on-surface" onclick="togglePasswordVisibility('regPassword', 'regPwdEye')" type="button">
+<span class="material-symbols-outlined text-lg" id="regPwdEye">visibility</span>
+</button>
+</div>
+</div>
+<!-- 7. Xác nhận mật khẩu (confirm_password) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-on-surface" for="regConfirmPassword">Xác nhận mật khẩu <span class="text-error">*</span></label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">lock_reset</span>
+<input class="w-full h-10 pl-10 pr-10 rounded-lg border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="regConfirmPassword" name="confirm_password" placeholder="Nhập lại mật khẩu" required="" type="password">
+<button aria-label="Hiện hoặc ẩn xác nhận mật khẩu" class="absolute right-2.5 text-on-surface-variant hover:text-on-surface" onclick="togglePasswordVisibility('regConfirmPassword', 'regConfirmEye')" type="button">
+<span class="material-symbols-outlined text-lg" id="regConfirmEye">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Register CTA -->
+<button class="mt-2 w-full h-11 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-sm font-semibold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer" type="submit">
+<span class="material-symbols-outlined text-xl">person_add</span>
+<span>Đăng ký tài khoản</span>
+</button>
+<!-- Quick link back to Login -->
+<p class="text-center text-sm text-on-surface-variant mt-1">
+              Đã có tài khoản?
+              <button class="font-semibold text-primary hover:underline cursor-pointer" onclick="switchAuthTab('login')" type="button">
+                Đăng nhập ngay
+              </button>
+</p>
+</form>
+</div>
+</div>
+<!-- Footer -->
+<div class="w-full max-w-xl mx-auto mt-8 pt-4 border-t border-outline-variant/30 flex flex-wrap items-center justify-between gap-2 text-xs text-on-surface-variant">
+<span>© 2025 MedCare. Bảo lưu mọi quyền.</span>
+<div class="flex items-center gap-1.5 font-medium">
+<span class="material-symbols-outlined text-primary text-sm">lock</span>
+<span>Kết nối bảo mật SSL 256-bit</span>
+</div>
+</div>
+</section>
+</main>
+<script>
+    function switchAuthTab(tab) {
+      const tabLogin = document.getElementById('tabBtnLogin');
+      const tabRegister = document.getElementById('tabBtnRegister');
+      const loginPanel = document.getElementById('loginPanel');
+      const registerPanel = document.getElementById('registerPanel');
+
+      if (tab === 'login') {
+        tabLogin.className = 'flex-1 pb-3.5 text-center font-display text-base font-bold text-primary border-b-2 border-primary transition-colors cursor-pointer';
+        tabRegister.className = 'flex-1 pb-3.5 text-center font-display text-base font-semibold text-on-surface-variant hover:text-on-surface border-b-2 border-transparent transition-colors cursor-pointer';
+        loginPanel.classList.remove('hidden');
+        registerPanel.classList.add('hidden');
+      } else {
+        tabRegister.className = 'flex-1 pb-3.5 text-center font-display text-base font-bold text-primary border-b-2 border-primary transition-colors cursor-pointer';
+        tabLogin.className = 'flex-1 pb-3.5 text-center font-display text-base font-semibold text-on-surface-variant hover:text-on-surface border-b-2 border-transparent transition-colors cursor-pointer';
+        registerPanel.classList.remove('hidden');
+        loginPanel.classList.add('hidden');
+      }
+    }
+
+    function switchLoginRole(role) {
+      const btnPatient = document.getElementById('roleBtnPatient');
+      const btnStaff = document.getElementById('roleBtnStaff');
+      const submitBtn = document.getElementById('loginSubmitBtn');
+      const roleNote = document.getElementById('loginRoleNote');
+
+      if (role === 'patient') {
+        btnPatient.className = 'flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-semibold bg-primary text-on-primary shadow-sm transition-all cursor-pointer';
+        btnStaff.className = 'flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all cursor-pointer';
+        submitBtn.className = 'mt-2 w-full h-11 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-sm font-semibold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer';
+        roleNote.innerHTML = '<span class="material-symbols-outlined text-primary text-xl shrink-0">info</span><p class="text-xs text-on-surface-variant leading-relaxed">Đăng nhập với tài khoản <strong>Người bệnh</strong> để đặt lịch khám, theo dõi lịch hẹn và xem kết quả khám bệnh trực tuyến.</p>';
+      } else {
+        btnStaff.className = 'flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-semibold bg-secondary text-on-secondary shadow-sm transition-all cursor-pointer';
+        btnPatient.className = 'flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all cursor-pointer';
+        submitBtn.className = 'mt-2 w-full h-11 rounded-lg bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary text-sm font-semibold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer';
+        roleNote.innerHTML = '<span class="material-symbols-outlined text-secondary text-xl shrink-0">info</span><p class="text-xs text-on-surface-variant leading-relaxed">Tài khoản <strong>Nhân viên y tế / Bác sĩ (STAFF)</strong> được cấp phát nội bộ bởi quản trị viên để truy cập hệ thống điều hành phòng khám.</p>';
+      }
+    }
+
+    function togglePasswordVisibility(inputId, iconId) {
+      const input = document.getElementById(inputId);
+      const icon = document.getElementById(iconId);
+      if (!input || !icon) return;
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+  </script>
+
+
+</body></html>

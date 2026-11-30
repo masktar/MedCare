@@ -1,0 +1,491 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed-variant":"#6a3b00","error":"#ba1a1a","background":"#f8f9ff","inverse-surface":"#213145","on-secondary-fixed":"#001453","secondary-container":"#708cfd","tertiary-fixed":"#ffdcbf","surface-tint":"#006780","on-tertiary-fixed":"#2d1600","surface-container-lowest":"#ffffff","inverse-primary":"#6cd3f7","on-secondary-fixed-variant":"#173bab","surface-container":"#e5eeff","primary-fixed":"#b7eaff","surface-container-high":"#dce9ff","primary-container":"#007f9d","surface-container-highest":"#d3e4fe","on-background":"#0b1c30","surface-container-low":"#eff4ff","on-error":"#ffffff","on-tertiary":"#ffffff","outline":"#6e797e","tertiary-container":"#a86516","secondary":"#3755c3","on-surface":"#0b1c30","primary":"#00647c","outline-variant":"#bdc8ce","on-primary-fixed":"#001f28","secondary-fixed":"#dde1ff","on-secondary-container":"#00217a","on-primary":"#ffffff","on-tertiary-container":"#fffbff","on-primary-fixed-variant":"#004e61","on-surface-variant":"#3e484d","error-container":"#ffdad6","secondary-fixed-dim":"#b8c4ff","surface-variant":"#d3e4fe","on-secondary":"#ffffff","on-error-container":"#93000a","tertiary-fixed-dim":"#ffb873","surface-bright":"#f8f9ff","surface-dim":"#cbdbf5","primary-fixed-dim":"#6cd3f7","surface":"#f8f9ff","inverse-on-surface":"#eaf1ff","tertiary":"#894e00","on-primary-container":"#fafdff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin":"1.5rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem"},fontFamily:{"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"title-md":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"],"title-lg":["Plus Jakarta Sans"]},fontSize:{"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"title-md":["16px",{lineHeight:"24px",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"title-lg":["18px",{lineHeight:"26px",fontWeight:"600"}]}}}};</script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="5ce55cfe-2083-4f7a-bcda-caebb81d00f2" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__stopWatching&quot;,&quot;value&quot;:true}"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__jsons&quot;,&quot;value&quot;:[]}"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__stopWatching&quot;,&quot;value&quot;:true}"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__jsons&quot;,&quot;value&quot;:[]}"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__stopWatching&quot;,&quot;value&quot;:true}"></script><script type="text/javascript" charset="utf-8" defer="" async="" src="chrome-extension://lnaahdmijnjnmgaalacdgakieangpjgp/inject-scripts/set-global.js" data-params="{&quot;name&quot;:&quot;__jsons&quot;,&quot;value&quot;:[]}"></script></head><body class="bg-surface font-body-md text-body-md text-on-surface" bis_status="ok" bis_frame_id="363" bis_body_id="fr_eprkgy1bontjzfuczdeqtj" bis_depth="1" bis_chainid="1" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:1280,&quot;h&quot;:1555,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-lg pb-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:256,&quot;h&quot;:1555,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm" bis_size="{&quot;x&quot;:0,&quot;y&quot;:24,&quot;w&quot;:256,&quot;h&quot;:32,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1148}"><span class="material-symbols-outlined text-primary text-headline-md" bis_size="{&quot;x&quot;:24,&quot;y&quot;:24,&quot;w&quot;:23,&quot;h&quot;:32,&quot;abs_x&quot;:-1269,&quot;abs_y&quot;:-1148}">local_hospital</span><span class="font-title-lg text-title-lg text-on-surface tracking-tight" bis_size="{&quot;x&quot;:55,&quot;y&quot;:27,&quot;w&quot;:77,&quot;h&quot;:26,&quot;abs_x&quot;:-1238,&quot;abs_y&quot;:-1145}">MedCare</span></div><nav class="flex-1 px-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:0,&quot;y&quot;:88,&quot;w&quot;:256,&quot;h&quot;:1387,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1084}"><div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:16,&quot;y&quot;:88,&quot;w&quot;:224,&quot;h&quot;:146,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-1084}"><span class="px-space-md text-label-sm font-label-sm text-outline tracking-wider uppercase" bis_size="{&quot;x&quot;:16,&quot;y&quot;:88,&quot;w&quot;:224,&quot;h&quot;:14,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-1084}">Dịch vụ người bệnh</span><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="đặt-lịch-khám" href="#" bis_size="{&quot;x&quot;:16,&quot;y&quot;:106,&quot;w&quot;:224,&quot;h&quot;:40,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-1066}"><span class="material-symbols-outlined mr-space-sm" bis_size="{&quot;x&quot;:32,&quot;y&quot;:114,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:-1261,&quot;abs_y&quot;:-1058}">calendar_add_on</span>Đặt lịch khám</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="lịch-hẹn-của-tôi" href="#" bis_size="{&quot;x&quot;:16,&quot;y&quot;:150,&quot;w&quot;:224,&quot;h&quot;:40,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-1022}"><span class="material-symbols-outlined mr-space-sm" bis_size="{&quot;x&quot;:32,&quot;y&quot;:158,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:-1261,&quot;abs_y&quot;:-1014}">event_note</span>Lịch hẹn của tôi</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="chi-tiết-lịch-hẹn" href="#" bis_size="{&quot;x&quot;:16,&quot;y&quot;:194,&quot;w&quot;:224,&quot;h&quot;:40,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-978}"><span class="material-symbols-outlined mr-space-sm" bis_size="{&quot;x&quot;:32,&quot;y&quot;:202,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:-1261,&quot;abs_y&quot;:-970}">description</span>Chi tiết lịch hẹn</a></div><div class="flex flex-col gap-space-xs pt-space-sm" bis_size="{&quot;x&quot;:16,&quot;y&quot;:242,&quot;w&quot;:224,&quot;h&quot;:66,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-930}"><span class="px-space-md text-label-sm font-label-sm text-outline tracking-wider uppercase" bis_size="{&quot;x&quot;:16,&quot;y&quot;:250,&quot;w&quot;:224,&quot;h&quot;:14,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-922}">Tài khoản</span><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="hồ-sơ-cá-nhân" href="#" bis_size="{&quot;x&quot;:16,&quot;y&quot;:268,&quot;w&quot;:224,&quot;h&quot;:40,&quot;abs_x&quot;:-1277,&quot;abs_y&quot;:-904}"><span class="material-symbols-outlined mr-space-sm" bis_size="{&quot;x&quot;:32,&quot;y&quot;:276,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:-1261,&quot;abs_y&quot;:-896}">person</span>Hồ sơ cá nhân</a></div></nav><div class="px-space-lg pt-space-md" bis_size="{&quot;x&quot;:0,&quot;y&quot;:1475,&quot;w&quot;:256,&quot;h&quot;:48,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:303}"><div class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-lg text-on-surface-variant" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1491,&quot;w&quot;:208,&quot;h&quot;:32,&quot;abs_x&quot;:-1269,&quot;abs_y&quot;:319}"><span class="material-symbols-outlined text-primary text-title-md" bis_size="{&quot;x&quot;:40,&quot;y&quot;:1495,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:-1253,&quot;abs_y&quot;:323}">badge</span><span class="font-label-md text-label-md font-bold" bis_size="{&quot;x&quot;:60,&quot;y&quot;:1499,&quot;w&quot;:119,&quot;h&quot;:16,&quot;abs_x&quot;:-1233,&quot;abs_y&quot;:327}">Phân hệ Người bệnh</span></div></div></aside><div class="pl-64" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:1280,&quot;h&quot;:1555,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-lg flex items-center justify-between" bis_size="{&quot;x&quot;:256,&quot;y&quot;:0,&quot;w&quot;:1024,&quot;h&quot;:64,&quot;abs_x&quot;:-1037,&quot;abs_y&quot;:-1172}"><div class="flex items-center gap-space-sm" bis_size="{&quot;x&quot;:280,&quot;y&quot;:16,&quot;w&quot;:282,&quot;h&quot;:32,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-1156}"><img alt="MedCare Clinic Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfKfHRpZVB1dew_21PkqsJlzQF2I8rJ33kON7_AN-vSnIa_Qf3df9JEAvr_vZ0GsQzxGjfG-syt_0k61yLrgvR8F0i7Lmio03Vg_FO4o-pK5b2ZsAxGpWcSNsQZDRykuus4sZ8OpoMgAk1pIClNIuX5ysQRhNY194enxf9ur4wQFjVB-82T4KYZ98OXtyalWdxfgAb8PZ4xmEKvUBWZeAsYJJocWVCKEscDklQAl_K" bis_size="{&quot;x&quot;:280,&quot;y&quot;:16,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-1156}"><span class="font-title-md text-title-md text-on-surface" bis_size="{&quot;x&quot;:320,&quot;y&quot;:20,&quot;w&quot;:242,&quot;h&quot;:24,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-1152}">Phòng Khám Đa Khoa MedCare</span></div><div class="flex items-center gap-space-md" bis_size="{&quot;x&quot;:1184,&quot;y&quot;:16,&quot;w&quot;:72,&quot;h&quot;:32,&quot;abs_x&quot;:-109,&quot;abs_y&quot;:-1156}"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-on-surface transition-colors" bis_size="{&quot;x&quot;:1184,&quot;y&quot;:20,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:-109,&quot;abs_y&quot;:-1152}">notifications</span><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67Jp4lCPoMFon0b3ldzheUSVwWnBpbo8OXBWESffYlK4bQAaq5sHH4veNUESgTqQkJbTqike0nPFEPB04gVn5ybntVpuheSSe6vbuDKRHSedDs6IOHsbHEWN5jHI8JxIlQGMrvycAOh3lvny7G1lvtXeGLCkiL4lLM-kMup9_dj0lnjBw9fM7v1_dJfPmymL9ijQPR8md6_xdUEseKwrsJgppQBH2ed94of3HJtVe" bis_size="{&quot;x&quot;:1224,&quot;y&quot;:16,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:-69,&quot;abs_y&quot;:-1156}"></div></header><main class="relative pt-16 w-full px-space-lg py-space-lg bg-surface" bis_size="{&quot;x&quot;:256,&quot;y&quot;:0,&quot;w&quot;:1024,&quot;h&quot;:1555,&quot;abs_x&quot;:-1037,&quot;abs_y&quot;:-1172}"><div class="flex flex-col w-full gap-space-lg" bis_size="{&quot;x&quot;:280,&quot;y&quot;:64,&quot;w&quot;:976,&quot;h&quot;:1467,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-1108}">
+<!-- Top Filter & Search Bar -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg" bis_size="{&quot;x&quot;:280,&quot;y&quot;:64,&quot;w&quot;:976,&quot;h&quot;:197,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-1108}"><div class="flex flex-col gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:88,&quot;w&quot;:928,&quot;h&quot;:149,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1084}"><div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container" bis_size="{&quot;x&quot;:304,&quot;y&quot;:88,&quot;w&quot;:928,&quot;h&quot;:53,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1084}"><div class="flex items-center gap-space-sm" bis_size="{&quot;x&quot;:304,&quot;y&quot;:88,&quot;w&quot;:623,&quot;h&quot;:44,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1084}"><span class="material-symbols-outlined text-primary text-headline-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:94,&quot;w&quot;:23,&quot;h&quot;:32,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1078}">calendar_month</span><div bis_size="{&quot;x&quot;:335,&quot;y&quot;:88,&quot;w&quot;:592,&quot;h&quot;:44,&quot;abs_x&quot;:-958,&quot;abs_y&quot;:-1084}"><h1 class="font-title-lg text-title-lg text-on-surface" bis_size="{&quot;x&quot;:335,&quot;y&quot;:88,&quot;w&quot;:592,&quot;h&quot;:26,&quot;abs_x&quot;:-958,&quot;abs_y&quot;:-1084}">Quy trình đặt lịch khám theo bác sĩ</h1><p class="font-body-sm text-body-sm text-on-surface-variant" bis_size="{&quot;x&quot;:335,&quot;y&quot;:114,&quot;w&quot;:592,&quot;h&quot;:18,&quot;abs_x&quot;:-958,&quot;abs_y&quot;:-1058}">Thực hiện tuần tự: Chọn Chuyên khoa → Bác sĩ → Ngày khám → Khung giờ còn chỗ → Xác nhận</p></div></div><div class="flex items-center gap-space-xs" bis_size="{&quot;x&quot;:1092,&quot;y&quot;:96,&quot;w&quot;:139,&quot;h&quot;:28,&quot;abs_x&quot;:-201,&quot;abs_y&quot;:-1076}"><span class="px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1" bis_size="{&quot;x&quot;:1092,&quot;y&quot;:96,&quot;w&quot;:139,&quot;h&quot;:28,&quot;abs_x&quot;:-201,&quot;abs_y&quot;:-1076}"><span class="material-symbols-outlined text-body-md" bis_size="{&quot;x&quot;:1100,&quot;y&quot;:100,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-193,&quot;abs_y&quot;:-1072}">verified</span> Hệ thống MedCare</span></div></div><div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:928,&quot;h&quot;:80,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}"><div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md flex-1" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:757,&quot;h&quot;:80,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}"><div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:80,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}"><label class="font-label-md text-label-md text-on-surface-variant flex items-center justify-between" for="filter-specialty" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:20,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}"><span class="flex items-center gap-space-xs font-bold text-primary" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:102,&quot;h&quot;:20,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}"><span class="w-5 h-5 rounded-full bg-primary text-on-primary text-center text-label-sm leading-5 inline-block" bis_size="{&quot;x&quot;:304,&quot;y&quot;:157,&quot;w&quot;:20,&quot;h&quot;:20,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-1015}">1</span> Chuyên khoa</span><span class="text-label-sm text-outline" bis_size="{&quot;x&quot;:496,&quot;y&quot;:160,&quot;w&quot;:49,&quot;h&quot;:14,&quot;abs_x&quot;:-797,&quot;abs_y&quot;:-1012}">Bắt buộc</span></label><select class="w-full h-11 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors cursor-pointer border border-transparent focus:border-primary" id="filter-specialty" bis_size="{&quot;x&quot;:304,&quot;y&quot;:181,&quot;w&quot;:241,&quot;h&quot;:44,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-991}"><option value="all" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Tất cả chuyên khoa</option><option value="Nội tổng quát" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Nội tổng quát</option><option value="Tim mạch" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Tim mạch</option><option value="Nhi khoa" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Nhi khoa</option><option value="Da liễu" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Da liễu</option><option value="Tai Mũi Họng" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Tai Mũi Họng</option></select></div><div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:561,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:80,&quot;abs_x&quot;:-732,&quot;abs_y&quot;:-1015}"><label class="font-label-md text-label-md text-on-surface-variant flex items-center justify-between" for="filter-doctor" bis_size="{&quot;x&quot;:561,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:20,&quot;abs_x&quot;:-732,&quot;abs_y&quot;:-1015}"><span class="flex items-center gap-space-xs font-bold text-primary" bis_size="{&quot;x&quot;:561,&quot;y&quot;:157,&quot;w&quot;:119,&quot;h&quot;:20,&quot;abs_x&quot;:-732,&quot;abs_y&quot;:-1015}"><span class="w-5 h-5 rounded-full bg-primary text-on-primary text-center text-label-sm leading-5 inline-block" bis_size="{&quot;x&quot;:561,&quot;y&quot;:157,&quot;w&quot;:20,&quot;h&quot;:20,&quot;abs_x&quot;:-732,&quot;abs_y&quot;:-1015}">2</span> Bác sĩ phụ trách</span><span class="text-label-sm text-outline" bis_size="{&quot;x&quot;:744,&quot;y&quot;:160,&quot;w&quot;:59,&quot;h&quot;:14,&quot;abs_x&quot;:-549,&quot;abs_y&quot;:-1012}">Theo khoa</span></label><select class="w-full h-11 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors cursor-pointer border border-transparent focus:border-primary" id="filter-doctor" bis_size="{&quot;x&quot;:561,&quot;y&quot;:181,&quot;w&quot;:241,&quot;h&quot;:44,&quot;abs_x&quot;:-732,&quot;abs_y&quot;:-991}"><option value="all" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Tất cả bác sĩ</option><option value="BS. CKII Nguyễn Văn An" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">BS. CKII Nguyễn Văn An (Nội tổng quát)</option><option value="ThS. BS Trần Thị Bình" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">ThS. BS Trần Thị Bình (Tim mạch)</option><option value="BS. CKI Lê Hoàng Minh" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">BS. CKI Lê Hoàng Minh (Nhi khoa)</option><option value="ThS. BS Phạm Thu Hà" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">ThS. BS Phạm Thu Hà (Da liễu)</option></select></div><div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:819,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:80,&quot;abs_x&quot;:-474,&quot;abs_y&quot;:-1015}"><label class="font-label-md text-label-md text-on-surface-variant flex items-center justify-between" for="filter-date" bis_size="{&quot;x&quot;:819,&quot;y&quot;:157,&quot;w&quot;:241,&quot;h&quot;:32,&quot;abs_x&quot;:-474,&quot;abs_y&quot;:-1015}"><span class="flex items-center gap-space-xs font-bold text-primary" bis_size="{&quot;x&quot;:819,&quot;y&quot;:157,&quot;w&quot;:173,&quot;h&quot;:32,&quot;abs_x&quot;:-474,&quot;abs_y&quot;:-1015}"><span class="w-5 h-5 rounded-full bg-primary text-on-primary text-center text-label-sm leading-5 inline-block" bis_size="{&quot;x&quot;:819,&quot;y&quot;:163,&quot;w&quot;:18,&quot;h&quot;:20,&quot;abs_x&quot;:-474,&quot;abs_y&quot;:-1009}">3</span> Ngày khám (YYYY-MM-DD)</span><span class="text-label-sm text-outline" bis_size="{&quot;x&quot;:993,&quot;y&quot;:159,&quot;w&quot;:68,&quot;h&quot;:28,&quot;abs_x&quot;:-300,&quot;abs_y&quot;:-1013}">Hôm nay / tới</span></label><input class="w-full h-11 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors cursor-pointer border border-transparent focus:border-primary" id="filter-date" type="date" value="2025-06-18" bis_size="{&quot;x&quot;:819,&quot;y&quot;:193,&quot;w&quot;:241,&quot;h&quot;:44,&quot;abs_x&quot;:-474,&quot;abs_y&quot;:-979}"></div></div><button class="h-11 px-space-lg rounded-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors flex items-center justify-center gap-space-xs shrink-0 cursor-pointer" id="btn-reset-filter" type="button" bis_size="{&quot;x&quot;:1077,&quot;y&quot;:193,&quot;w&quot;:154,&quot;h&quot;:44,&quot;abs_x&quot;:-216,&quot;abs_y&quot;:-979}"><span class="material-symbols-outlined text-title-md" bis_size="{&quot;x&quot;:1101,&quot;y&quot;:203,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:-192,&quot;abs_y&quot;:-969}">restart_alt</span> Đặt lại bộ lọc</button></div></div></section>
+<!-- Main 12-Column Split Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start" bis_size="{&quot;x&quot;:280,&quot;y&quot;:285,&quot;w&quot;:976,&quot;h&quot;:1246,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-887}">
+<!-- Left 8 Columns: Danh sách bác sĩ & Khung giờ -->
+<div class="lg:col-span-8 flex flex-col gap-space-md" bis_size="{&quot;x&quot;:280,&quot;y&quot;:285,&quot;w&quot;:642,&quot;h&quot;:1246,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-887}">
+<div class="flex items-center justify-between px-space-xs" bis_size="{&quot;x&quot;:280,&quot;y&quot;:285,&quot;w&quot;:642,&quot;h&quot;:26,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-887}">
+<div class="flex items-center gap-space-sm" bis_size="{&quot;x&quot;:284,&quot;y&quot;:285,&quot;w&quot;:240,&quot;h&quot;:26,&quot;abs_x&quot;:-1009,&quot;abs_y&quot;:-887}">
+<span class="font-title-lg text-title-lg text-on-surface" bis_size="{&quot;x&quot;:284,&quot;y&quot;:285,&quot;w&quot;:171,&quot;h&quot;:26,&quot;abs_x&quot;:-1009,&quot;abs_y&quot;:-887}">Bác sĩ đang làm việc</span>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm" id="doctor-count-badge" bis_size="{&quot;x&quot;:463,&quot;y&quot;:287,&quot;w&quot;:60,&quot;h&quot;:22,&quot;abs_x&quot;:-830,&quot;abs_y&quot;:-885}">4 bác sĩ</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:721,&quot;y&quot;:290,&quot;w&quot;:197,&quot;h&quot;:16,&quot;abs_x&quot;:-572,&quot;abs_y&quot;:-882}">Chọn khung giờ phù hợp bên dưới</span>
+</div>
+<div class="flex flex-col gap-space-lg" id="doctor-list" bis_size="{&quot;x&quot;:280,&quot;y&quot;:327,&quot;w&quot;:642,&quot;h&quot;:1204,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-845}"><!-- Doctor Card 1 -->
+<article class="doctor-card bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md transition-all" data-doctor="BS. CKII Nguyễn Văn An" data-specialty="Nội tổng quát" bis_size="{&quot;x&quot;:280,&quot;y&quot;:327,&quot;w&quot;:642,&quot;h&quot;:283,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-845}">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:351,&quot;w&quot;:594,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-821}">
+    <div class="flex items-center gap-space-md min-w-0" bis_size="{&quot;x&quot;:304,&quot;y&quot;:351,&quot;w&quot;:398,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-821}">
+      <img class="w-16 h-16 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Portrait of BS. CKII Nguyễn Văn An" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAemJ-aVP8SpZ0WT9FPKRjFmppc0XnHzT0eWThSA0nBL56d-MYW29fkvAOsTQKW__gS329SR0pLgCvC5198jUZV9TTeLlfz4fiue4YUpnVcEX40uxgyHwS4iw7gscP-EpMYQ2d7phUtLhYtbDxXHLBJXCjjnnopl73zihPHkgQifMY0LeZyVt3Ux9pySbI3YrKylNC6SpYNWMr9wbm4QNg6vtZNBuk7hb5DpFkWN70" bis_size="{&quot;x&quot;:304,&quot;y&quot;:351,&quot;w&quot;:64,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-821}">
+      <div class="flex flex-col gap-space-xs min-w-0" bis_size="{&quot;x&quot;:384,&quot;y&quot;:358,&quot;w&quot;:318,&quot;h&quot;:50,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-814}">
+        <div class="flex flex-wrap items-center gap-space-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:358,&quot;w&quot;:318,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-814}">
+          <h2 class="font-title-lg text-title-lg text-on-surface truncate" bis_size="{&quot;x&quot;:384,&quot;y&quot;:358,&quot;w&quot;:202,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-814}">BS. CKII Nguyễn Văn An</h2>
+          <span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold" bis_size="{&quot;x&quot;:594,&quot;y&quot;:362,&quot;w&quot;:108,&quot;h&quot;:18,&quot;abs_x&quot;:-699,&quot;abs_y&quot;:-810}">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary" bis_size="{&quot;x&quot;:602,&quot;y&quot;:368,&quot;w&quot;:6,&quot;h&quot;:6,&quot;abs_x&quot;:-691,&quot;abs_y&quot;:-804}"></span> Đang làm việc
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:388,&quot;w&quot;:318,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-784}">
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:384,&quot;y&quot;:388,&quot;w&quot;:100,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-784}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:384,&quot;y&quot;:388,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-784}">stethoscope</span> Nội tổng quát
+          </span>
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:500,&quot;y&quot;:388,&quot;w&quot;:136,&quot;h&quot;:20,&quot;abs_x&quot;:-793,&quot;abs_y&quot;:-784}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:500,&quot;y&quot;:388,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-793,&quot;abs_y&quot;:-784}">meeting_room</span> Phòng 102 - Tầng 1
+          </span>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- Time Slots List -->
+  <div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:304,&quot;y&quot;:431,&quot;w&quot;:594,&quot;h&quot;:155,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-741}">
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:320,&quot;y&quot;:447,&quot;w&quot;:562,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-725}">
+      <span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1" bis_size="{&quot;x&quot;:320,&quot;y&quot;:447,&quot;w&quot;:240,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-725}">
+        <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:320,&quot;y&quot;:447,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-725}">schedule</span> Khung giờ khám khả dụng trong ngày
+      </span>
+      <span class="text-label-sm text-on-surface-variant" bis_size="{&quot;x&quot;:714,&quot;y&quot;:450,&quot;w&quot;:168,&quot;h&quot;:14,&quot;abs_x&quot;:-579,&quot;abs_y&quot;:-722}">Sức chứa: 5 bệnh nhân/khung</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" bis_size="{&quot;x&quot;:320,&quot;y&quot;:475,&quot;w&quot;:562,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-697}">
+      <!-- Slot 1: Available -->
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="3" data-capacity="5" data-doctor="BS. CKII Nguyễn Văn An" data-end="08:30" data-remain="2" data-room="Phòng 102" data-specialty="Nội tổng quát" data-start="08:00" data-status="AVAILABLE" data-time="08:00 - 08:30" type="button" bis_size="{&quot;x&quot;:320,&quot;y&quot;:475,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-697}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:337,&quot;y&quot;:484,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-688}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:337,&quot;y&quot;:484,&quot;w&quot;:92,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-688}">08:00 - 08:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:429,&quot;y&quot;:488,&quot;w&quot;:55,&quot;h&quot;:32,&quot;abs_x&quot;:-864,&quot;abs_y&quot;:-684}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:337,&quot;y&quot;:528,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-644}">
+          <span bis_size="{&quot;x&quot;:337,&quot;y&quot;:533,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-639}">Đã đặt: 3/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:396,&quot;y&quot;:533,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-897,&quot;abs_y&quot;:-639}">Còn nhận: 2 chỗ</span>
+        </div>
+      </button>
+
+      <!-- Slot 2: Full (Disabled) -->
+      <button class="px-space-md py-space-sm rounded-lg bg-surface-container text-outline opacity-60 cursor-not-allowed text-left flex flex-col gap-1" disabled="" title="Khung giờ đã đầy - Không thể chọn" type="button" bis_size="{&quot;x&quot;:510,&quot;y&quot;:475,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-783,&quot;abs_y&quot;:-697}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:526,&quot;y&quot;:483,&quot;w&quot;:150,&quot;h&quot;:40,&quot;abs_x&quot;:-767,&quot;abs_y&quot;:-689}">
+          <span class="font-title-md text-body-md line-through" bis_size="{&quot;x&quot;:526,&quot;y&quot;:483,&quot;w&quot;:78,&quot;h&quot;:40,&quot;abs_x&quot;:-767,&quot;abs_y&quot;:-689}">09:00 - 09:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-surface-container-highest text-outline font-bold" bis_size="{&quot;x&quot;:604,&quot;y&quot;:487,&quot;w&quot;:71,&quot;h&quot;:32,&quot;abs_x&quot;:-689,&quot;abs_y&quot;:-685}">Đã đầy (5/5)</span>
+        </div>
+        <div class="text-label-sm flex items-center justify-between w-full pt-1 border-t border-surface-container-high" bis_size="{&quot;x&quot;:526,&quot;y&quot;:527,&quot;w&quot;:150,&quot;h&quot;:33,&quot;abs_x&quot;:-767,&quot;abs_y&quot;:-645}">
+          <span bis_size="{&quot;x&quot;:526,&quot;y&quot;:532,&quot;w&quot;:63,&quot;h&quot;:28,&quot;abs_x&quot;:-767,&quot;abs_y&quot;:-640}">Sức chứa: 5</span>
+          <span class="text-error font-semibold" bis_size="{&quot;x&quot;:589,&quot;y&quot;:532,&quot;w&quot;:87,&quot;h&quot;:28,&quot;abs_x&quot;:-704,&quot;abs_y&quot;:-640}">Còn nhận: 0 chỗ</span>
+        </div>
+      </button>
+
+      <!-- Slot 3: Available -->
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="1" data-capacity="5" data-doctor="BS. CKII Nguyễn Văn An" data-end="10:30" data-remain="4" data-room="Phòng 102" data-specialty="Nội tổng quát" data-start="10:00" data-status="AVAILABLE" data-time="10:00 - 10:30" type="button" bis_size="{&quot;x&quot;:700,&quot;y&quot;:475,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-593,&quot;abs_y&quot;:-697}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:717,&quot;y&quot;:484,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-688}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:717,&quot;y&quot;:484,&quot;w&quot;:90,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-688}">10:00 - 10:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:807,&quot;y&quot;:488,&quot;w&quot;:57,&quot;h&quot;:32,&quot;abs_x&quot;:-486,&quot;abs_y&quot;:-684}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:717,&quot;y&quot;:528,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-644}">
+          <span bis_size="{&quot;x&quot;:717,&quot;y&quot;:533,&quot;w&quot;:58,&quot;h&quot;:28,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-639}">Đã đặt: 1/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:775,&quot;y&quot;:533,&quot;w&quot;:90,&quot;h&quot;:28,&quot;abs_x&quot;:-518,&quot;abs_y&quot;:-639}">Còn nhận: 4 chỗ</span>
+        </div>
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- Doctor Card 2 -->
+<article class="doctor-card bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md transition-all" data-doctor="ThS. BS Trần Thị Bình" data-specialty="Tim mạch" bis_size="{&quot;x&quot;:280,&quot;y&quot;:634,&quot;w&quot;:642,&quot;h&quot;:283,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-538}">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:658,&quot;w&quot;:594,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-514}">
+    <div class="flex items-center gap-space-md min-w-0" bis_size="{&quot;x&quot;:304,&quot;y&quot;:658,&quot;w&quot;:368,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-514}">
+      <img class="w-16 h-16 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Portrait of ThS. BS Trần Thị Bình" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX4keDh5LXKmo1tEeA8pwTLdBYCFTITTp2YO3GJEveZmmspKlwVEoDu55xBeltlz5Y5WAbg834vLZoZADZ7gi2arzQjebiU0y94-Ybvk0ee7-mLCYDdbLIeG3Xk6E9iZ-_hPZNfvtNoPZvpD1hS8UdG7HplaCi4OI4dJXtyTuaQTkVkwgbP5QbeymL3OsGeuLZ1E0hwqnNDORIcl9ZWL40uK1HYvu_BOf2gPXHwUKG" bis_size="{&quot;x&quot;:304,&quot;y&quot;:658,&quot;w&quot;:64,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-514}">
+      <div class="flex flex-col gap-space-xs min-w-0" bis_size="{&quot;x&quot;:384,&quot;y&quot;:665,&quot;w&quot;:288,&quot;h&quot;:50,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-507}">
+        <div class="flex flex-wrap items-center gap-space-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:665,&quot;w&quot;:288,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-507}">
+          <h2 class="font-title-lg text-title-lg text-on-surface truncate" bis_size="{&quot;x&quot;:384,&quot;y&quot;:665,&quot;w&quot;:172,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-507}">ThS. BS Trần Thị Bình</h2>
+          <span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold" bis_size="{&quot;x&quot;:564,&quot;y&quot;:669,&quot;w&quot;:108,&quot;h&quot;:18,&quot;abs_x&quot;:-729,&quot;abs_y&quot;:-503}">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary" bis_size="{&quot;x&quot;:572,&quot;y&quot;:675,&quot;w&quot;:6,&quot;h&quot;:6,&quot;abs_x&quot;:-721,&quot;abs_y&quot;:-497}"></span> Đang làm việc
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:695,&quot;w&quot;:288,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-477}">
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:384,&quot;y&quot;:695,&quot;w&quot;:78,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-477}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:384,&quot;y&quot;:695,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-477}">favorite</span> Tim mạch
+          </span>
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:478,&quot;y&quot;:695,&quot;w&quot;:141,&quot;h&quot;:20,&quot;abs_x&quot;:-815,&quot;abs_y&quot;:-477}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:478,&quot;y&quot;:695,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-815,&quot;abs_y&quot;:-477}">meeting_room</span> Phòng 205 - Tầng 2
+          </span>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:304,&quot;y&quot;:738,&quot;w&quot;:594,&quot;h&quot;:155,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-434}">
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:320,&quot;y&quot;:754,&quot;w&quot;:562,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-418}">
+      <span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1" bis_size="{&quot;x&quot;:320,&quot;y&quot;:754,&quot;w&quot;:240,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-418}">
+        <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:320,&quot;y&quot;:754,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-418}">schedule</span> Khung giờ khám khả dụng trong ngày
+      </span>
+      <span class="text-label-sm text-on-surface-variant" bis_size="{&quot;x&quot;:714,&quot;y&quot;:757,&quot;w&quot;:168,&quot;h&quot;:14,&quot;abs_x&quot;:-579,&quot;abs_y&quot;:-415}">Sức chứa: 5 bệnh nhân/khung</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" bis_size="{&quot;x&quot;:320,&quot;y&quot;:782,&quot;w&quot;:562,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-390}">
+      <!-- Slot 1: Sắp hết (Còn 1) -->
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="4" data-capacity="5" data-doctor="ThS. BS Trần Thị Bình" data-end="09:00" data-remain="1" data-room="Phòng 205" data-specialty="Tim mạch" data-start="08:30" data-status="AVAILABLE" data-time="08:30 - 09:00" type="button" bis_size="{&quot;x&quot;:320,&quot;y&quot;:782,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-390}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:337,&quot;y&quot;:791,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-381}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:337,&quot;y&quot;:791,&quot;w&quot;:93,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-381}">08:30 - 09:00</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-tertiary-fixed text-on-tertiary-fixed font-bold" bis_size="{&quot;x&quot;:430,&quot;y&quot;:795,&quot;w&quot;:54,&quot;h&quot;:32,&quot;abs_x&quot;:-863,&quot;abs_y&quot;:-377}">Sắp đầy</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:337,&quot;y&quot;:835,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-337}">
+          <span bis_size="{&quot;x&quot;:337,&quot;y&quot;:840,&quot;w&quot;:60,&quot;h&quot;:28,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-332}">Đã đặt: 4/5</span>
+          <span class="text-tertiary font-bold" bis_size="{&quot;x&quot;:397,&quot;y&quot;:840,&quot;w&quot;:87,&quot;h&quot;:28,&quot;abs_x&quot;:-896,&quot;abs_y&quot;:-332}">Còn nhận: 1 chỗ</span>
+        </div>
+      </button>
+
+      <!-- Slot 2: Available -->
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="2" data-capacity="5" data-doctor="ThS. BS Trần Thị Bình" data-end="10:00" data-remain="3" data-room="Phòng 205" data-specialty="Tim mạch" data-start="09:30" data-status="AVAILABLE" data-time="09:30 - 10:00" type="button" bis_size="{&quot;x&quot;:510,&quot;y&quot;:782,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-783,&quot;abs_y&quot;:-390}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:527,&quot;y&quot;:791,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-381}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:527,&quot;y&quot;:791,&quot;w&quot;:91,&quot;h&quot;:40,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-381}">09:30 - 10:00</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:618,&quot;y&quot;:795,&quot;w&quot;:56,&quot;h&quot;:32,&quot;abs_x&quot;:-675,&quot;abs_y&quot;:-377}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:527,&quot;y&quot;:835,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-337}">
+          <span bis_size="{&quot;x&quot;:527,&quot;y&quot;:840,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-332}">Đã đặt: 2/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:586,&quot;y&quot;:840,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-707,&quot;abs_y&quot;:-332}">Còn nhận: 3 chỗ</span>
+        </div>
+      </button>
+
+      <!-- Slot 3: Closed / Full -->
+      <button class="px-space-md py-space-sm rounded-lg bg-surface-container text-outline opacity-60 cursor-not-allowed text-left flex flex-col gap-1" disabled="" title="Khung giờ đã đóng (CLOSED)" type="button" bis_size="{&quot;x&quot;:700,&quot;y&quot;:782,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-593,&quot;abs_y&quot;:-390}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:716,&quot;y&quot;:790,&quot;w&quot;:150,&quot;h&quot;:40,&quot;abs_x&quot;:-577,&quot;abs_y&quot;:-382}">
+          <span class="font-title-md text-body-md line-through" bis_size="{&quot;x&quot;:716,&quot;y&quot;:790,&quot;w&quot;:62,&quot;h&quot;:40,&quot;abs_x&quot;:-577,&quot;abs_y&quot;:-382}">14:00 - 14:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-surface-container-highest text-outline font-bold" bis_size="{&quot;x&quot;:778,&quot;y&quot;:794,&quot;w&quot;:87,&quot;h&quot;:32,&quot;abs_x&quot;:-515,&quot;abs_y&quot;:-378}">Đã đóng (CLOSED)</span>
+        </div>
+        <div class="text-label-sm flex items-center justify-between w-full pt-1 border-t border-surface-container-high" bis_size="{&quot;x&quot;:716,&quot;y&quot;:834,&quot;w&quot;:150,&quot;h&quot;:19,&quot;abs_x&quot;:-577,&quot;abs_y&quot;:-338}">
+          <span bis_size="{&quot;x&quot;:716,&quot;y&quot;:839,&quot;w&quot;:66,&quot;h&quot;:14,&quot;abs_x&quot;:-577,&quot;abs_y&quot;:-333}">Sức chứa: 5</span>
+          <span class="text-outline font-semibold" bis_size="{&quot;x&quot;:798,&quot;y&quot;:839,&quot;w&quot;:68,&quot;h&quot;:14,&quot;abs_x&quot;:-495,&quot;abs_y&quot;:-333}">Ngừng nhận</span>
+        </div>
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- Doctor Card 3 -->
+<article class="doctor-card bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md transition-all" data-doctor="BS. CKI Lê Hoàng Minh" data-specialty="Nhi khoa" bis_size="{&quot;x&quot;:280,&quot;y&quot;:941,&quot;w&quot;:642,&quot;h&quot;:283,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:-231}">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:965,&quot;w&quot;:594,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-207}">
+    <div class="flex items-center gap-space-md min-w-0" bis_size="{&quot;x&quot;:304,&quot;y&quot;:965,&quot;w&quot;:389,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-207}">
+      <img class="w-16 h-16 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Portrait of BS. CKI Lê Hoàng Minh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCzOhE5UXKEWwM78M7wKfRE1xUJPf_jcm-K97pJtJDHovR1DF0nAOymlGmijEF8GrvTnoIf28AH_rXoUz1cuJnoKxccDpvAvgOaSuvhUFZQaFwLyBtOqbzu2QVRRhQK2FtUc6JrFrHHglr40kqWWQM53ysH1cFAxfnunWCzlou2-ZaFGFaBt9kWXbrcksmn0gSdKic8-qzlWLoUZd60_ZjWlTBKmc5Y9GuO0EUqF-r" bis_size="{&quot;x&quot;:304,&quot;y&quot;:965,&quot;w&quot;:64,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-207}">
+      <div class="flex flex-col gap-space-xs min-w-0" bis_size="{&quot;x&quot;:384,&quot;y&quot;:972,&quot;w&quot;:309,&quot;h&quot;:50,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-200}">
+        <div class="flex flex-wrap items-center gap-space-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:972,&quot;w&quot;:309,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-200}">
+          <h2 class="font-title-lg text-title-lg text-on-surface truncate" bis_size="{&quot;x&quot;:384,&quot;y&quot;:972,&quot;w&quot;:193,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-200}">BS. CKI Lê Hoàng Minh</h2>
+          <span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold" bis_size="{&quot;x&quot;:585,&quot;y&quot;:976,&quot;w&quot;:108,&quot;h&quot;:18,&quot;abs_x&quot;:-708,&quot;abs_y&quot;:-196}">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary" bis_size="{&quot;x&quot;:593,&quot;y&quot;:982,&quot;w&quot;:6,&quot;h&quot;:6,&quot;abs_x&quot;:-700,&quot;abs_y&quot;:-190}"></span> Đang làm việc
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1002,&quot;w&quot;:309,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-170}">
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1002,&quot;w&quot;:72,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-170}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1002,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:-170}">child_care</span> Nhi khoa
+          </span>
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:472,&quot;y&quot;:1002,&quot;w&quot;:142,&quot;h&quot;:20,&quot;abs_x&quot;:-821,&quot;abs_y&quot;:-170}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:472,&quot;y&quot;:1002,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-821,&quot;abs_y&quot;:-170}">meeting_room</span> Phòng 304 - Tầng 3
+          </span>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:304,&quot;y&quot;:1045,&quot;w&quot;:594,&quot;h&quot;:155,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:-127}">
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1061,&quot;w&quot;:562,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-111}">
+      <span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1061,&quot;w&quot;:240,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-111}">
+        <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1061,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-111}">schedule</span> Khung giờ khám khả dụng trong ngày
+      </span>
+      <span class="text-label-sm text-on-surface-variant" bis_size="{&quot;x&quot;:714,&quot;y&quot;:1064,&quot;w&quot;:168,&quot;h&quot;:14,&quot;abs_x&quot;:-579,&quot;abs_y&quot;:-108}">Sức chứa: 5 bệnh nhân/khung</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1089,&quot;w&quot;:562,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-83}">
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="0" data-capacity="5" data-doctor="BS. CKI Lê Hoàng Minh" data-end="08:30" data-remain="5" data-room="Phòng 304" data-specialty="Nhi khoa" data-start="08:00" data-status="AVAILABLE" data-time="08:00 - 08:30" type="button" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1089,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:-83}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:337,&quot;y&quot;:1098,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-74}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:337,&quot;y&quot;:1098,&quot;w&quot;:92,&quot;h&quot;:40,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-74}">08:00 - 08:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:429,&quot;y&quot;:1102,&quot;w&quot;:55,&quot;h&quot;:32,&quot;abs_x&quot;:-864,&quot;abs_y&quot;:-70}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:337,&quot;y&quot;:1142,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-30}">
+          <span bis_size="{&quot;x&quot;:337,&quot;y&quot;:1147,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-956,&quot;abs_y&quot;:-25}">Đã đặt: 0/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:396,&quot;y&quot;:1147,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-897,&quot;abs_y&quot;:-25}">Còn nhận: 5 chỗ</span>
+        </div>
+      </button>
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="3" data-capacity="5" data-doctor="BS. CKI Lê Hoàng Minh" data-end="11:00" data-remain="2" data-room="Phòng 304" data-specialty="Nhi khoa" data-start="10:30" data-status="AVAILABLE" data-time="10:30 - 11:00" type="button" bis_size="{&quot;x&quot;:510,&quot;y&quot;:1089,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-783,&quot;abs_y&quot;:-83}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1098,&quot;w&quot;:148,&quot;h&quot;:20,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-74}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1098,&quot;w&quot;:89,&quot;h&quot;:20,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-74}">10:30 - 11:00</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:616,&quot;y&quot;:1099,&quot;w&quot;:58,&quot;h&quot;:18,&quot;abs_x&quot;:-677,&quot;abs_y&quot;:-73}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1122,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-50}">
+          <span bis_size="{&quot;x&quot;:527,&quot;y&quot;:1127,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:-45}">Đã đặt: 3/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:586,&quot;y&quot;:1127,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-707,&quot;abs_y&quot;:-45}">Còn nhận: 2 chỗ</span>
+        </div>
+      </button>
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="2" data-capacity="5" data-doctor="BS. CKI Lê Hoàng Minh" data-end="15:30" data-remain="3" data-room="Phòng 304" data-specialty="Nhi khoa" data-start="15:00" data-status="AVAILABLE" data-time="15:00 - 15:30" type="button" bis_size="{&quot;x&quot;:700,&quot;y&quot;:1089,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-593,&quot;abs_y&quot;:-83}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1098,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-74}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1098,&quot;w&quot;:90,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-74}">15:00 - 15:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:807,&quot;y&quot;:1102,&quot;w&quot;:58,&quot;h&quot;:32,&quot;abs_x&quot;:-486,&quot;abs_y&quot;:-70}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1142,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-30}">
+          <span bis_size="{&quot;x&quot;:717,&quot;y&quot;:1147,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:-25}">Đã đặt: 2/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:777,&quot;y&quot;:1147,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-516,&quot;abs_y&quot;:-25}">Còn nhận: 3 chỗ</span>
+        </div>
+      </button>
+    </div>
+  </div>
+</article>
+
+<!-- Doctor Card 4 -->
+<article class="doctor-card bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md transition-all" data-doctor="ThS. BS Phạm Thu Hà" data-specialty="Da liễu" bis_size="{&quot;x&quot;:280,&quot;y&quot;:1248,&quot;w&quot;:642,&quot;h&quot;:283,&quot;abs_x&quot;:-1013,&quot;abs_y&quot;:76}">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" bis_size="{&quot;x&quot;:304,&quot;y&quot;:1272,&quot;w&quot;:594,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:100}">
+    <div class="flex items-center gap-space-md min-w-0" bis_size="{&quot;x&quot;:304,&quot;y&quot;:1272,&quot;w&quot;:374,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:100}">
+      <img class="w-16 h-16 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Portrait of ThS. BS Phạm Thu Hà" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAatiL3Z7wNRKhUB87FXV4vEYHA9H1X2MKlZGdFTYMTcSWSY5i24EO6jQUXWi5lApMRwipqii07IrpNKfQzs92Cl5KGxRfEOwiZXpwPpay2nUowQ9dCpYf8pftrXuW2KDc9KeYOapMWrUtawmtxBGTBI5LMg9K1xwZMcRz2cU594IsfIUNKIMEE-j3tidU6MV5jWJddTXV_ccQ3uiBHrhVZP1CiRxQqPqavA3tMO8td" bis_size="{&quot;x&quot;:304,&quot;y&quot;:1272,&quot;w&quot;:64,&quot;h&quot;:64,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:100}">
+      <div class="flex flex-col gap-space-xs min-w-0" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1279,&quot;w&quot;:294,&quot;h&quot;:50,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:107}">
+        <div class="flex flex-wrap items-center gap-space-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1279,&quot;w&quot;:294,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:107}">
+          <h2 class="font-title-lg text-title-lg text-on-surface truncate" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1279,&quot;w&quot;:178,&quot;h&quot;:26,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:107}">ThS. BS Phạm Thu Hà</h2>
+          <span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold" bis_size="{&quot;x&quot;:570,&quot;y&quot;:1283,&quot;w&quot;:108,&quot;h&quot;:18,&quot;abs_x&quot;:-723,&quot;abs_y&quot;:111}">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary" bis_size="{&quot;x&quot;:578,&quot;y&quot;:1289,&quot;w&quot;:6,&quot;h&quot;:6,&quot;abs_x&quot;:-715,&quot;abs_y&quot;:117}"></span> Đang làm việc
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1309,&quot;w&quot;:294,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:137}">
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1309,&quot;w&quot;:59,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:137}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:384,&quot;y&quot;:1309,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-909,&quot;abs_y&quot;:137}">dermatology</span> Da liễu
+          </span>
+          <span class="flex items-center gap-1" bis_size="{&quot;x&quot;:459,&quot;y&quot;:1309,&quot;w&quot;:136,&quot;h&quot;:20,&quot;abs_x&quot;:-834,&quot;abs_y&quot;:137}">
+            <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:459,&quot;y&quot;:1309,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-834,&quot;abs_y&quot;:137}">meeting_room</span> Phòng 108 - Tầng 1
+          </span>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:304,&quot;y&quot;:1352,&quot;w&quot;:594,&quot;h&quot;:155,&quot;abs_x&quot;:-989,&quot;abs_y&quot;:180}">
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1368,&quot;w&quot;:562,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:196}">
+      <span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1368,&quot;w&quot;:240,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:196}">
+        <span class="material-symbols-outlined text-primary text-body-md" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1368,&quot;w&quot;:14,&quot;h&quot;:20,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:196}">schedule</span> Khung giờ khám khả dụng trong ngày
+      </span>
+      <span class="text-label-sm text-on-surface-variant" bis_size="{&quot;x&quot;:714,&quot;y&quot;:1371,&quot;w&quot;:168,&quot;h&quot;:14,&quot;abs_x&quot;:-579,&quot;abs_y&quot;:199}">Sức chứa: 5 bệnh nhân/khung</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1396,&quot;w&quot;:562,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:224}">
+      <button class="px-space-md py-space-sm rounded-lg bg-surface-container text-outline opacity-60 cursor-not-allowed text-left flex flex-col gap-1" disabled="" title="Khung giờ đã đầy - Không thể chọn" type="button" bis_size="{&quot;x&quot;:320,&quot;y&quot;:1396,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-973,&quot;abs_y&quot;:224}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:336,&quot;y&quot;:1404,&quot;w&quot;:150,&quot;h&quot;:40,&quot;abs_x&quot;:-957,&quot;abs_y&quot;:232}">
+          <span class="font-title-md text-body-md line-through" bis_size="{&quot;x&quot;:336,&quot;y&quot;:1404,&quot;w&quot;:78,&quot;h&quot;:40,&quot;abs_x&quot;:-957,&quot;abs_y&quot;:232}">08:00 - 08:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-surface-container-highest text-outline font-bold" bis_size="{&quot;x&quot;:414,&quot;y&quot;:1408,&quot;w&quot;:71,&quot;h&quot;:32,&quot;abs_x&quot;:-879,&quot;abs_y&quot;:236}">Đã đầy (5/5)</span>
+        </div>
+        <div class="text-label-sm flex items-center justify-between w-full pt-1 border-t border-surface-container-high" bis_size="{&quot;x&quot;:336,&quot;y&quot;:1448,&quot;w&quot;:150,&quot;h&quot;:33,&quot;abs_x&quot;:-957,&quot;abs_y&quot;:276}">
+          <span bis_size="{&quot;x&quot;:336,&quot;y&quot;:1453,&quot;w&quot;:63,&quot;h&quot;:28,&quot;abs_x&quot;:-957,&quot;abs_y&quot;:281}">Sức chứa: 5</span>
+          <span class="text-error font-semibold" bis_size="{&quot;x&quot;:399,&quot;y&quot;:1453,&quot;w&quot;:87,&quot;h&quot;:28,&quot;abs_x&quot;:-894,&quot;abs_y&quot;:281}">Còn nhận: 0 chỗ</span>
+        </div>
+      </button>
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="3" data-capacity="5" data-doctor="ThS. BS Phạm Thu Hà" data-end="09:30" data-remain="2" data-room="Phòng 108" data-specialty="Da liễu" data-start="09:00" data-status="AVAILABLE" data-time="09:00 - 09:30" type="button" bis_size="{&quot;x&quot;:510,&quot;y&quot;:1396,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-783,&quot;abs_y&quot;:224}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1405,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:233}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1405,&quot;w&quot;:92,&quot;h&quot;:40,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:233}">09:00 - 09:30</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:619,&quot;y&quot;:1409,&quot;w&quot;:55,&quot;h&quot;:32,&quot;abs_x&quot;:-674,&quot;abs_y&quot;:237}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:527,&quot;y&quot;:1449,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:277}">
+          <span bis_size="{&quot;x&quot;:527,&quot;y&quot;:1454,&quot;w&quot;:59,&quot;h&quot;:28,&quot;abs_x&quot;:-766,&quot;abs_y&quot;:282}">Đã đặt: 3/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:586,&quot;y&quot;:1454,&quot;w&quot;:88,&quot;h&quot;:28,&quot;abs_x&quot;:-707,&quot;abs_y&quot;:282}">Còn nhận: 2 chỗ</span>
+        </div>
+      </button>
+      <button class="slot-btn px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-all text-left flex flex-col gap-1 border border-transparent hover:border-primary cursor-pointer" data-booked="1" data-capacity="5" data-doctor="ThS. BS Phạm Thu Hà" data-end="14:00" data-remain="4" data-room="Phòng 108" data-specialty="Da liễu" data-start="13:30" data-status="AVAILABLE" data-time="13:30 - 14:00" type="button" bis_size="{&quot;x&quot;:700,&quot;y&quot;:1396,&quot;w&quot;:182,&quot;h&quot;:95,&quot;abs_x&quot;:-593,&quot;abs_y&quot;:224}">
+        <div class="flex items-center justify-between w-full" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1405,&quot;w&quot;:148,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:233}">
+          <span class="font-title-md text-body-md font-bold" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1405,&quot;w&quot;:90,&quot;h&quot;:40,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:233}">13:30 - 14:00</span>
+          <span class="px-1.5 py-0.5 rounded text-label-sm bg-primary-fixed text-on-primary-fixed font-bold" bis_size="{&quot;x&quot;:807,&quot;y&quot;:1409,&quot;w&quot;:57,&quot;h&quot;:32,&quot;abs_x&quot;:-486,&quot;abs_y&quot;:237}">Còn chỗ</span>
+        </div>
+        <div class="text-label-sm text-on-surface-variant flex items-center justify-between w-full pt-1 border-t border-surface-container" bis_size="{&quot;x&quot;:717,&quot;y&quot;:1449,&quot;w&quot;:148,&quot;h&quot;:33,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:277}">
+          <span bis_size="{&quot;x&quot;:717,&quot;y&quot;:1454,&quot;w&quot;:58,&quot;h&quot;:28,&quot;abs_x&quot;:-576,&quot;abs_y&quot;:282}">Đã đặt: 1/5</span>
+          <span class="text-primary font-bold" bis_size="{&quot;x&quot;:775,&quot;y&quot;:1454,&quot;w&quot;:90,&quot;h&quot;:28,&quot;abs_x&quot;:-518,&quot;abs_y&quot;:282}">Còn nhận: 4 chỗ</span>
+        </div>
+      </button>
+    </div>
+  </div>
+</article></div>
+</div>
+<!-- Right 4 Columns: Panel xác nhận đặt lịch -->
+<aside class="lg:col-span-4 sticky top-20 flex flex-col gap-space-md" bis_size="{&quot;x&quot;:946,&quot;y&quot;:285,&quot;w&quot;:309,&quot;h&quot;:985,&quot;abs_x&quot;:-347,&quot;abs_y&quot;:-887}"><div class="bg-surface-container-lowest rounded-xl shadow-md p-space-lg flex flex-col gap-space-md" bis_size="{&quot;x&quot;:946,&quot;y&quot;:285,&quot;w&quot;:309,&quot;h&quot;:985,&quot;abs_x&quot;:-347,&quot;abs_y&quot;:-887}">
+  <div class="flex items-center justify-between border-b border-surface-container pb-space-sm" bis_size="{&quot;x&quot;:970,&quot;y&quot;:309,&quot;w&quot;:261,&quot;h&quot;:75,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-863}">
+    <div class="flex items-center gap-space-sm" bis_size="{&quot;x&quot;:970,&quot;y&quot;:309,&quot;w&quot;:197,&quot;h&quot;:66,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-863}">
+      <span class="material-symbols-outlined text-primary text-headline-md" bis_size="{&quot;x&quot;:970,&quot;y&quot;:326,&quot;w&quot;:23,&quot;h&quot;:32,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-846}">event_available</span>
+      <div bis_size="{&quot;x&quot;:1002,&quot;y&quot;:309,&quot;w&quot;:165,&quot;h&quot;:66,&quot;abs_x&quot;:-291,&quot;abs_y&quot;:-863}">
+        <h3 class="font-title-lg text-title-lg text-on-surface" bis_size="{&quot;x&quot;:1002,&quot;y&quot;:309,&quot;w&quot;:165,&quot;h&quot;:26,&quot;abs_x&quot;:-291,&quot;abs_y&quot;:-863}">Xác nhận đặt lịch</h3>
+        <span class="text-label-sm text-outline" bis_size="{&quot;x&quot;:1002,&quot;y&quot;:339,&quot;w&quot;:151,&quot;h&quot;:34,&quot;abs_x&quot;:-291,&quot;abs_y&quot;:-833}">Bước 6: Xác nhận thông tin hẹn</span>
+      </div>
+    </div>
+    <span class="px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold" bis_size="{&quot;x&quot;:1167,&quot;y&quot;:326,&quot;w&quot;:64,&quot;h&quot;:32,&quot;abs_x&quot;:-126,&quot;abs_y&quot;:-846}">Bước 6/7</span>
+  </div>
+
+  <!-- Selected Appointment Summary -->
+  <div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm" bis_size="{&quot;x&quot;:970,&quot;y&quot;:400,&quot;w&quot;:261,&quot;h&quot;:211,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-772}">
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:986,&quot;y&quot;:416,&quot;w&quot;:229,&quot;h&quot;:20,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-756}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:418,&quot;w&quot;:74,&quot;h&quot;:16,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-754}">Bác sĩ khám:</span>
+      <span class="font-title-md text-body-md text-on-surface font-bold text-right" id="summary-doctor" bis_size="{&quot;x&quot;:1141,&quot;y&quot;:416,&quot;w&quot;:74,&quot;h&quot;:20,&quot;abs_x&quot;:-152,&quot;abs_y&quot;:-756}">BS. CKII Nguyễn Văn An</span>
+    </div>
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:986,&quot;y&quot;:444,&quot;w&quot;:229,&quot;h&quot;:20,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-728}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:446,&quot;w&quot;:80,&quot;h&quot;:16,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-726}">Chuyên khoa:</span>
+      <span class="font-body-md text-body-md text-on-surface" id="summary-specialty" bis_size="{&quot;x&quot;:1203,&quot;y&quot;:444,&quot;w&quot;:12,&quot;h&quot;:20,&quot;abs_x&quot;:-90,&quot;abs_y&quot;:-728}">Nội tổng quát</span>
+    </div>
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:986,&quot;y&quot;:472,&quot;w&quot;:229,&quot;h&quot;:20,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-700}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:474,&quot;w&quot;:76,&quot;h&quot;:16,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-698}">Phòng khám:</span>
+      <span class="font-body-md text-body-md text-on-surface" id="summary-room" bis_size="{&quot;x&quot;:1203,&quot;y&quot;:472,&quot;w&quot;:12,&quot;h&quot;:20,&quot;abs_x&quot;:-90,&quot;abs_y&quot;:-700}">Phòng 102 - Tầng 1</span>
+    </div>
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:986,&quot;y&quot;:500,&quot;w&quot;:229,&quot;h&quot;:20,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-672}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:502,&quot;w&quot;:69,&quot;h&quot;:16,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-670}">Ngày khám:</span>
+      <span class="font-label-lg text-label-lg text-primary font-bold" id="summary-date" bis_size="{&quot;x&quot;:1133,&quot;y&quot;:500,&quot;w&quot;:82,&quot;h&quot;:20,&quot;abs_x&quot;:-160,&quot;abs_y&quot;:-672}">2025-06-18 (Thứ Tư)</span>
+    </div>
+    <div class="flex items-center justify-between" bis_size="{&quot;x&quot;:986,&quot;y&quot;:528,&quot;w&quot;:229,&quot;h&quot;:20,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-644}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:530,&quot;w&quot;:63,&quot;h&quot;:16,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-642}">Khung giờ:</span>
+      <span class="font-label-lg text-label-lg text-primary font-bold" id="summary-datetime" bis_size="{&quot;x&quot;:1202,&quot;y&quot;:528,&quot;w&quot;:13,&quot;h&quot;:20,&quot;abs_x&quot;:-91,&quot;abs_y&quot;:-644}">08:30 - 09:00</span>
+    </div>
+    <div class="flex items-center justify-between border-t border-surface-container pt-1.5" bis_size="{&quot;x&quot;:986,&quot;y&quot;:556,&quot;w&quot;:229,&quot;h&quot;:39,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-616}">
+      <span class="font-label-md text-label-md text-on-surface-variant" bis_size="{&quot;x&quot;:986,&quot;y&quot;:563,&quot;w&quot;:98,&quot;h&quot;:32,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-609}">Tình trạng khung:</span>
+      <span class="font-label-sm text-label-sm text-primary font-bold" id="summary-status" bis_size="{&quot;x&quot;:1085,&quot;y&quot;:565,&quot;w&quot;:130,&quot;h&quot;:28,&quot;abs_x&quot;:-208,&quot;abs_y&quot;:-607}">Đã chọn khung giờ khám</span>
+    </div>
+  </div>
+
+  <!-- Rule Notice & Duplicate Alert -->
+  <div class="bg-tertiary-fixed text-on-tertiary-fixed rounded-lg p-space-md flex flex-col gap-1.5" bis_size="{&quot;x&quot;:970,&quot;y&quot;:627,&quot;w&quot;:261,&quot;h&quot;:122,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-545}">
+    <div class="flex items-start gap-space-sm" bis_size="{&quot;x&quot;:986,&quot;y&quot;:643,&quot;w&quot;:229,&quot;h&quot;:90,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-529}">
+      <span class="material-symbols-outlined text-tertiary text-title-md shrink-0 mt-0.5" bis_size="{&quot;x&quot;:986,&quot;y&quot;:645,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:-307,&quot;abs_y&quot;:-527}">warning</span>
+      <div class="flex flex-col gap-0.5" bis_size="{&quot;x&quot;:1010,&quot;y&quot;:643,&quot;w&quot;:205,&quot;h&quot;:90,&quot;abs_x&quot;:-283,&quot;abs_y&quot;:-529}">
+        <p class="font-label-md text-label-md font-bold" bis_size="{&quot;x&quot;:1010,&quot;y&quot;:643,&quot;w&quot;:205,&quot;h&quot;:16,&quot;abs_x&quot;:-283,&quot;abs_y&quot;:-529}">Cảnh báo quy định đặt lịch</p>
+        <p class="font-body-sm text-body-sm" bis_size="{&quot;x&quot;:1010,&quot;y&quot;:661,&quot;w&quot;:205,&quot;h&quot;:72,&quot;abs_x&quot;:-283,&quot;abs_y&quot;:-511}">
+          Mỗi người bệnh không được giữ 2 lịch hẹn trùng thời gian. Khung giờ đã đầy hoặc đã đóng (CLOSED) sẽ bị vô hiệu hóa.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Patient Info Form -->
+  <form class="flex flex-col gap-space-md" id="booking-form" bis_size="{&quot;x&quot;:970,&quot;y&quot;:765,&quot;w&quot;:261,&quot;h&quot;:196,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-407}">
+    <div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:970,&quot;y&quot;:765,&quot;w&quot;:261,&quot;h&quot;:60,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-407}">
+      <label class="font-label-md text-label-md text-on-surface-variant flex items-center justify-between" for="patient-name" bis_size="{&quot;x&quot;:970,&quot;y&quot;:765,&quot;w&quot;:261,&quot;h&quot;:16,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-407}"><span>Họ và tên người bệnh <span class="text-error">*</span></span><span class="text-label-sm text-primary font-bold ml-auto">Mã BN: BN-10029</span></label>
+      <input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors" id="patient-name" placeholder="Ví dụ: Nguyễn Minh Tuấn" required="" type="text" value="Lê Minh Tuấn" bis_size="{&quot;x&quot;:970,&quot;y&quot;:785,&quot;w&quot;:261,&quot;h&quot;:40,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-387}">
+    </div>
+    <div class="grid grid-cols-2 gap-space-sm" bis_size="{&quot;x&quot;:970,&quot;y&quot;:841,&quot;w&quot;:261,&quot;h&quot;:60,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-331}">
+      <div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:970,&quot;y&quot;:841,&quot;w&quot;:126,&quot;h&quot;:60,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-331}">
+        <label class="font-label-md text-label-md text-on-surface-variant" for="patient-dob" bis_size="{&quot;x&quot;:970,&quot;y&quot;:841,&quot;w&quot;:126,&quot;h&quot;:16,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-331}">Năm sinh <span class="text-error" bis_size="{&quot;x&quot;:1028,&quot;y&quot;:841,&quot;w&quot;:6,&quot;h&quot;:15,&quot;abs_x&quot;:-265,&quot;abs_y&quot;:-331}">*</span></label>
+        <input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors" id="patient-dob" max="2025" min="1900" placeholder="1992" required="" type="number" value="1992" bis_size="{&quot;x&quot;:970,&quot;y&quot;:861,&quot;w&quot;:126,&quot;h&quot;:40,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-311}">
+      </div>
+      <div class="flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:1105,&quot;y&quot;:841,&quot;w&quot;:126,&quot;h&quot;:60,&quot;abs_x&quot;:-188,&quot;abs_y&quot;:-331}">
+        <label class="font-label-md text-label-md text-on-surface-variant" for="patient-phone" bis_size="{&quot;x&quot;:1105,&quot;y&quot;:841,&quot;w&quot;:126,&quot;h&quot;:16,&quot;abs_x&quot;:-188,&quot;abs_y&quot;:-331}">Số điện thoại <span class="text-error" bis_size="{&quot;x&quot;:1184,&quot;y&quot;:841,&quot;w&quot;:6,&quot;h&quot;:15,&quot;abs_x&quot;:-109,&quot;abs_y&quot;:-331}">*</span></label>
+        <input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container transition-colors" id="patient-phone" placeholder="0912 345 678" required="" type="tel" value="0912 345 678" bis_size="{&quot;x&quot;:1105,&quot;y&quot;:861,&quot;w&quot;:126,&quot;h&quot;:40,&quot;abs_x&quot;:-188,&quot;abs_y&quot;:-311}">
+      </div>
+    </div>
+
+    <!-- Alert Banner when no slot or duplicate -->
+    <div class="hidden p-space-sm rounded-lg bg-surface-container text-error text-body-sm font-label-md flex items-center gap-space-xs" id="booking-error-msg" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">
+      <span class="material-symbols-outlined text-title-md" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">error</span>
+      <span id="booking-error-text" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:-1293,&quot;abs_y&quot;:-1172}">Vui lòng chọn khung giờ khám khả dụng!</span>
+    </div>
+
+    <button class="w-full h-11 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-all flex items-center justify-center gap-space-xs cursor-pointer" id="btn-confirm-booking" type="submit" bis_size="{&quot;x&quot;:970,&quot;y&quot;:917,&quot;w&quot;:261,&quot;h&quot;:44,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-255}">
+      <span class="material-symbols-outlined text-title-md" bis_size="{&quot;x&quot;:1013,&quot;y&quot;:927,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:-280,&quot;abs_y&quot;:-245}">check_circle</span>
+      Xác nhận đặt lịch khám
+    </button>
+  </form>
+
+  <!-- Booking Success Result (Format LH000101) -->
+  <div class="bg-primary-fixed text-on-primary-fixed rounded-xl p-space-md flex flex-col gap-space-sm border border-primary/20" id="booking-success" bis_size="{&quot;x&quot;:970,&quot;y&quot;:977,&quot;w&quot;:261,&quot;h&quot;:269,&quot;abs_x&quot;:-323,&quot;abs_y&quot;:-195}">
+    <div class="flex items-center gap-space-sm" bis_size="{&quot;x&quot;:987,&quot;y&quot;:994,&quot;w&quot;:227,&quot;h&quot;:60,&quot;abs_x&quot;:-306,&quot;abs_y&quot;:-178}">
+      <span class="material-symbols-outlined text-primary text-headline-md" style="font-variation-settings: 'FILL' 1;" bis_size="{&quot;x&quot;:987,&quot;y&quot;:1008,&quot;w&quot;:23,&quot;h&quot;:32,&quot;abs_x&quot;:-306,&quot;abs_y&quot;:-164}">verified</span>
+      <div class="flex flex-col" bis_size="{&quot;x&quot;:1019,&quot;y&quot;:994,&quot;w&quot;:195,&quot;h&quot;:60,&quot;abs_x&quot;:-274,&quot;abs_y&quot;:-178}">
+        <span class="font-title-md text-title-md font-bold" bis_size="{&quot;x&quot;:1019,&quot;y&quot;:994,&quot;w&quot;:195,&quot;h&quot;:24,&quot;abs_x&quot;:-274,&quot;abs_y&quot;:-178}">Đặt lịch thành công!</span>
+        <span class="font-body-sm text-body-sm" bis_size="{&quot;x&quot;:1019,&quot;y&quot;:1018,&quot;w&quot;:195,&quot;h&quot;:36,&quot;abs_x&quot;:-274,&quot;abs_y&quot;:-154}">Bước 7: Đã cấp mã lịch hẹn chính thức</span>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest rounded-lg p-space-md flex flex-col gap-space-xs" bis_size="{&quot;x&quot;:987,&quot;y&quot;:1062,&quot;w&quot;:227,&quot;h&quot;:167,&quot;abs_x&quot;:-306,&quot;abs_y&quot;:-110}"><div class="flex items-center justify-between"><span class="font-label-md text-label-md text-on-surface-variant">Mã lịch hẹn:</span><span class="font-title-lg text-title-lg text-primary tracking-wide font-bold" id="appointment-code">LH000101</span></div><div class="text-body-sm text-on-surface-variant flex items-center justify-between border-t border-surface-container pt-1.5"><span>Trạng thái:</span><span class="text-primary font-bold flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary"></span> BOOKED (Đã ghi nhận hệ thống)</span></div><div class="text-body-sm text-on-surface flex items-center justify-between border-t border-surface-container pt-1.5"><span class="text-on-surface-variant font-label-md text-label-md">Thời gian:</span><span class="font-semibold text-primary font-body-sm text-right">08:30 - 09:00 • 2025-06-18</span></div><p class="font-body-sm text-body-sm text-outline pt-1">Quý khách vui lòng đến trước giờ hẹn 15 phút tại bàn tiếp đón để xác nhận phiếu khám.</p></div>
+  </div>
+</div></aside>
+</div>
+</div>
+<script>
+  (function () {
+    const specialtyFilter = document.getElementById('filter-specialty');
+    const doctorFilter = document.getElementById('filter-doctor');
+    const dateFilter = document.getElementById('filter-date');
+    const resetBtn = document.getElementById('btn-reset-filter');
+    const doctorCards = document.querySelectorAll('.doctor-card');
+    const countBadge = document.getElementById('doctor-count-badge');
+
+    const slotButtons = document.querySelectorAll('.slot-btn');
+    const summaryDoctor = document.getElementById('summary-doctor');
+    const summarySpecialty = document.getElementById('summary-specialty');
+    const summaryRoom = document.getElementById('summary-room');
+    const summaryDatetime = document.getElementById('summary-datetime');
+
+    const bookingForm = document.getElementById('booking-form');
+    const bookingSuccess = document.getElementById('booking-success');
+
+    let selectedSlot = null;
+
+    function filterDoctors() {
+      const spec = specialtyFilter.value;
+      const doc = doctorFilter.value;
+      let visibleCount = 0;
+
+      doctorCards.forEach((card) => {
+        const cardSpec = card.getAttribute('data-specialty');
+        const cardDoc = card.getAttribute('data-doctor');
+        const matchSpec = spec === 'all' || cardSpec === spec;
+        const matchDoc = doc === 'all' || cardDoc === doc;
+
+        if (matchSpec && matchDoc) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      countBadge.textContent = visibleCount + ' bác sĩ';
+    }
+
+    specialtyFilter.addEventListener('change', filterDoctors);
+    doctorFilter.addEventListener('change', filterDoctors);
+
+    resetBtn.addEventListener('click', () => {
+      specialtyFilter.value = 'all';
+      doctorFilter.value = 'all';
+      dateFilter.value = '2025-05-14';
+      filterDoctors();
+    });
+
+    slotButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        slotButtons.forEach((b) => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-lowest', 'text-on-surface');
+          const sub = b.querySelector('span:last-child');
+          if (sub) sub.classList.remove('text-on-primary');
+        });
+
+        btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+        btn.classList.add('bg-primary', 'text-on-primary');
+        const sub = btn.querySelector('span:last-child');
+        if (sub) sub.classList.add('text-on-primary');
+
+        selectedSlot = {
+          doctor: btn.getAttribute('data-doctor'),
+          specialty: btn.getAttribute('data-specialty'),
+          room: btn.getAttribute('data-room'),
+          time: btn.getAttribute('data-time'),
+          date: dateFilter.value || '2025-05-14'
+        };
+
+        summaryDoctor.textContent = selectedSlot.doctor;
+        summarySpecialty.textContent = selectedSlot.specialty;
+        summaryRoom.textContent = selectedSlot.room;
+        summaryDatetime.textContent = selectedSlot.date + ' • ' + selectedSlot.time;
+        bookingSuccess.classList.add('hidden');
+      });
+    });
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!selectedSlot) {
+        summaryDoctor.textContent = 'Vui lòng chọn khung giờ!';
+        summaryDoctor.classList.add('text-error');
+        return;
+      }
+      summaryDoctor.classList.remove('text-error');
+      bookingSuccess.classList.remove('hidden');
+    });
+  })();
+</script></main></div>
+
+
+
+
+
+</body></html>
