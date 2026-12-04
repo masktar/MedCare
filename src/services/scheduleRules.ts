@@ -27,6 +27,11 @@ export function formatDateISO(date: Date): string {
   return `${y}-${m}-${d}`;
 }
 
+export function formatDateVN(input?: string | null): string {
+  if (!input) return '';
+  return input.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, '$3/$2/$1');
+}
+
 export function addDaysISO(dateISO: string, days: number): string {
   const [y, m, d] = dateISO.split('-').map((v) => parseInt(v, 10));
   const dt = new Date(y, (m || 1) - 1, d || 1);

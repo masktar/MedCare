@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Avatar } from '../../components/Avatar';
+import { DateInput } from '../../components/DateInput';
 import { useClinic } from '../../context/ClinicContext';
 import { TODAY_DATE } from '../../data/seedData';
 import {
@@ -11,6 +12,7 @@ import {
   findDoctorBufferViolation,
   findDoctorOverlapSlot,
   FIXED_SLOT_DURATION_MINUTES,
+  formatDateVN,
   getDoctorDayBufferIntervals,
   isPastDateTime,
   MAX_SLOT_CAPACITY,
@@ -350,7 +352,7 @@ export const SlotManagementPage: React.FC = () => {
                 <strong>
                   {firstConflictSlot.startTime} - {firstConflictSlot.endTime}
                 </strong>{' '}
-                ngày <strong>{firstConflictSlot.date}</strong> bị trùng giờ với khung khác.
+                ngày <strong>{formatDateVN(firstConflictSlot.date)}</strong> bị trùng giờ với khung khác.
               </p>
             </div>
           </div>
@@ -382,10 +384,9 @@ export const SlotManagementPage: React.FC = () => {
             <div className="flex flex-col gap-1">
               <label className="font-label-sm text-on-surface-variant">Ngày khám</label>
               <div className="flex items-center gap-1.5">
-                <input
-                  type="date"
+                <DateInput
                   value={dateFilter}
-                  onChange={(e) => setDateFilter(e.target.value)}
+                  onChange={(val) => setDateFilter(val)}
                   className="flex-1 h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm tabular-nums"
                 />
                 {dateFilter && (
@@ -485,7 +486,7 @@ export const SlotManagementPage: React.FC = () => {
               hourglass_bottom
             </span>
             <span>
-              Khoảng thời gian đệm không nhận đặt lịch trong ngày {dateFilter}
+              Khoảng thời gian đệm không nhận đặt lịch trong ngày {formatDateVN(dateFilter)}
             </span>
           </div>
           <div className="flex items-center gap-2 flex-wrap">
@@ -569,7 +570,7 @@ export const SlotManagementPage: React.FC = () => {
                         {slot.startTime} - {slot.endTime}
                       </span>
                       <span className="block font-label-sm text-on-surface-variant tabular-nums">
-                        Ngày: {slot.date} • Đệm {bufferVal}p
+                        Ngày: {formatDateVN(slot.date)} • Đệm {bufferVal}p
                       </span>
                     </div>
 
@@ -802,15 +803,14 @@ export const SlotManagementPage: React.FC = () => {
 
                 <div className="flex flex-col gap-1.5">
                   <label className="font-label-md font-semibold text-on-surface">
-                    2. Ngày khám (YYYY-MM-DD) <span className="text-error">*</span>
+                    2. Ngày khám (dd/mm/yyyy) <span className="text-error">*</span>
                   </label>
-                  <input
-                    type="date"
+                  <DateInput
                     min={isCoreFieldsLocked ? undefined : TODAY_DATE}
                     disabled={isCoreFieldsLocked}
                     value={formDate}
-                    onChange={(e) => setFormDate(e.target.value)}
-                    className="w-full h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md tabular-nums disabled:opacity-60 disabled:cursor-not-allowed"
+                    onChange={(val) => setFormDate(val)}
+                    className="w-full h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md tabular-nums"
                   />
                 </div>
 
@@ -869,7 +869,7 @@ export const SlotManagementPage: React.FC = () => {
                         <strong>
                           {liveOverlapSlot.startTime} - {liveOverlapSlot.endTime}
                         </strong>{' '}
-                        tại <strong>{overlapRoom?.code}</strong> trong ngày {formDate}.
+                        tại <strong>{overlapRoom?.code}</strong> trong ngày {formatDateVN(formDate)}.
                       </p>
                     </div>
                   </div>
@@ -1044,11 +1044,10 @@ export const SlotManagementPage: React.FC = () => {
               </div>
               <div className="flex flex-col gap-1">
                 <label className="font-label-md font-semibold">Ngày áp dụng</label>
-                <input
-                  type="date"
+                <DateInput
                   min={TODAY_DATE}
                   value={autoDate}
-                  onChange={(e) => setAutoDate(e.target.value)}
+                  onChange={(val) => setAutoDate(val)}
                   className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface tabular-nums"
                 />
               </div>

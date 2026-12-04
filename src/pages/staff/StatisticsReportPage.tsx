@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { Avatar } from '../../components/Avatar';
+import { DateInput } from '../../components/DateInput';
 import { useClinic } from '../../context/ClinicContext';
-import { getMonthDateRange, MAX_SLOT_CAPACITY } from '../../services/scheduleRules';
+import { formatDateVN, getMonthDateRange, MAX_SLOT_CAPACITY } from '../../services/scheduleRules';
 
 export const StatisticsReportPage: React.FC = () => {
   const { appointments, doctors, slots, updateSlot, navigate } = useClinic();
@@ -147,20 +148,18 @@ export const StatisticsReportPage: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm pt-2 border-t border-surface-container-low">
           <div className="flex flex-col gap-1">
             <label className="font-label-sm text-on-surface-variant">Từ ngày</label>
-            <input
-              type="date"
+            <DateInput
               value={fromDate}
-              onChange={(e) => setFromDate(e.target.value)}
-              className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-primary"
+              onChange={(val) => setFromDate(val)}
+              className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm tabular-nums focus-within:ring-2 focus-within:ring-primary"
             />
           </div>
           <div className="flex flex-col gap-1">
             <label className="font-label-sm text-on-surface-variant">Đến ngày</label>
-            <input
-              type="date"
+            <DateInput
               value={toDate}
-              onChange={(e) => setToDate(e.target.value)}
-              className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-primary"
+              onChange={(val) => setToDate(val)}
+              className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm tabular-nums focus-within:ring-2 focus-within:ring-primary"
             />
           </div>
           <div className="flex flex-col gap-1">
@@ -407,7 +406,7 @@ export const StatisticsReportPage: React.FC = () => {
                           {doc?.fullName}
                         </p>
                         <p className="font-body-sm text-on-surface-variant tabular-nums">
-                          {slot.startTime} - {slot.endTime} • {slot.date} •{' '}
+                          {slot.startTime} - {slot.endTime} • {formatDateVN(slot.date)} •{' '}
                           <strong className="text-on-surface">
                             {slot.bookedCount}/{slot.capacity} lượt
                           </strong>

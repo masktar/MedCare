@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useClinic } from '../context/ClinicContext';
 import { CLINIC_LOGO_URL } from '../data/seedData';
+import { formatDateVN } from '../services/scheduleRules';
 import { AppRoute, UserRole } from '../types/clinic';
 import { Avatar } from './Avatar';
 
@@ -376,10 +377,10 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
                               {n.title}
                             </p>
                             <p className="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
-                              {n.message}
+                              {formatDateVN(n.message)}
                             </p>
                             <span className="font-label-sm text-label-sm text-outline mt-1 block">
-                              {n.time}
+                              {formatDateVN(n.time)}
                             </span>
                           </div>
                         </button>

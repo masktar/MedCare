@@ -1,7 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { Avatar } from '../../components/Avatar';
+import { DateInput } from '../../components/DateInput';
 import { useClinic } from '../../context/ClinicContext';
 import { TODAY_DATE } from '../../data/seedData';
+import { formatDateVN } from '../../services/scheduleRules';
 import { AppointmentStatus } from '../../types/clinic';
 import { renderStatusBadge } from '../patient/MyAppointmentsPage';
 
@@ -241,17 +243,11 @@ export const ReceptionCheckInPage: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="relative">
-              <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">
-                calendar_today
-              </span>
-              <input
-                type="date"
-                value={dateFilter}
-                onChange={(e) => setDateFilter(e.target.value)}
-                className="h-10 pl-9 pr-3 rounded-lg bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-primary tabular-nums"
-              />
-            </div>
+            <DateInput
+              value={dateFilter}
+              onChange={(val) => setDateFilter(val)}
+              className="h-10 min-w-[165px] px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md focus-within:ring-2 focus-within:ring-primary tabular-nums"
+            />
             {dateFilter && (
               <button
                 type="button"
@@ -359,7 +355,7 @@ export const ReceptionCheckInPage: React.FC = () => {
                         <p className="font-semibold text-on-surface">
                           {apt.startTime} - {apt.endTime}
                         </p>
-                        <p className="font-body-sm text-on-surface-variant">{apt.date}</p>
+                        <p className="font-body-sm text-on-surface-variant">{formatDateVN(apt.date)}</p>
                       </td>
                       <td className="py-3.5 px-space-md">{renderStatusBadge(apt.status)}</td>
                       <td className="py-3.5 px-space-md text-right">

@@ -5,7 +5,7 @@ import {
 } from '../../components/AppointmentModals';
 import { Avatar } from '../../components/Avatar';
 import { useClinic } from '../../context/ClinicContext';
-import { isPastDateTime } from '../../services/scheduleRules';
+import { formatDateVN, isPastDateTime } from '../../services/scheduleRules';
 import { Appointment, AppointmentStatus } from '../../types/clinic';
 
 export function renderStatusBadge(status: AppointmentStatus) {
@@ -167,7 +167,7 @@ export const MyAppointmentsPage: React.FC = () => {
             </p>
             <p className="font-body-sm text-body-sm text-primary-fixed/90 truncate">
               {nextUpcoming
-                ? `Kế tiếp: ${nextUpcoming.date} (${nextUpcoming.startTime})`
+                ? `Kế tiếp: ${formatDateVN(nextUpcoming.date)} (${nextUpcoming.startTime})`
                 : 'Chưa có lịch hẹn sắp tới'}
             </p>
           </div>
@@ -327,7 +327,7 @@ export const MyAppointmentsPage: React.FC = () => {
                           <span>Ngày khám</span>
                         </span>
                         <span className="font-title-md text-title-md text-on-surface font-bold tabular-nums block mt-0.5">
-                          {apt.date}
+                          {formatDateVN(apt.date)}
                         </span>
                       </div>
                       <div className="p-3 rounded-lg bg-surface-container-low">
@@ -433,7 +433,7 @@ export const MyAppointmentsPage: React.FC = () => {
                         </span>
                       </td>
                       <td className="py-3.5 px-space-md tabular-nums">
-                        <p className="font-semibold text-on-surface">{apt.date}</p>
+                        <p className="font-semibold text-on-surface">{formatDateVN(apt.date)}</p>
                         <p className="font-body-sm text-primary">
                           {apt.startTime} - {apt.endTime}
                         </p>

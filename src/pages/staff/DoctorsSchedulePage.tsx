@@ -1,11 +1,13 @@
 import React, { useMemo, useState } from 'react';
 import { Avatar } from '../../components/Avatar';
+import { DateInput } from '../../components/DateInput';
 import { useClinic } from '../../context/ClinicContext';
 import { TODAY_DATE } from '../../data/seedData';
 import {
   addMinutesToTime,
   DEFAULT_SLOT_CAPACITY,
   FIXED_SLOT_DURATION_MINUTES,
+  formatDateVN,
   MAX_SLOT_CAPACITY,
 } from '../../services/scheduleRules';
 import { ActiveStatus, Doctor } from '../../types/clinic';
@@ -413,12 +415,11 @@ export const DoctorsSchedulePage: React.FC = () => {
                 <label className="font-label-md font-semibold text-on-surface">
                   Ngày làm việc
                 </label>
-                <input
-                  type="date"
+                <DateInput
                   min={TODAY_DATE}
                   value={slotDate}
-                  onChange={(e) => {
-                    setSlotDate(e.target.value);
+                  onChange={(val) => {
+                    setSlotDate(val);
                     setSlotError('');
                   }}
                   className="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md tabular-nums"
@@ -528,7 +529,7 @@ export const DoctorsSchedulePage: React.FC = () => {
                           {slot.startTime} - {slot.endTime}
                         </span>
                         <span className="text-body-sm text-on-surface-variant tabular-nums">
-                          {slot.date}
+                          {formatDateVN(slot.date)}
                         </span>
                         <span className="px-2 py-0.5 rounded bg-surface-container text-primary font-mono text-xs font-bold">
                           {room?.code}

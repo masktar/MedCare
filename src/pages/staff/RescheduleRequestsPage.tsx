@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Avatar } from '../../components/Avatar';
 import { useClinic } from '../../context/ClinicContext';
 import { BACKEND_PHASE2_NOTES } from '../../docs/backendIntegrationNotes';
-import { isSlotAvailableForBooking, timesOverlap } from '../../services/scheduleRules';
+import { formatDateVN, isSlotAvailableForBooking, timesOverlap } from '../../services/scheduleRules';
 import {
   AffectedPatientResolution,
   RescheduleRequest,
@@ -399,7 +399,7 @@ export const RescheduleRequestsPage: React.FC = () => {
                         </span>
                       </div>
                       <p className="font-body-sm text-on-surface-variant mt-0.5 tabular-nums">
-                        Tạo lúc: {req.createdAt} • Cập nhật: {req.updatedAt}
+                        Tạo lúc: {formatDateVN(req.createdAt)} • Cập nhật: {formatDateVN(req.updatedAt)}
                       </p>
                     </div>
                   </div>
@@ -442,7 +442,7 @@ export const RescheduleRequestsPage: React.FC = () => {
                       {req.oldStartTime} - {req.oldEndTime}
                     </p>
                     <p className="font-body-sm text-on-surface-variant tabular-nums">
-                      Ngày {req.oldDate}
+                      Ngày {formatDateVN(req.oldDate)}
                     </p>
                   </div>
 
@@ -454,7 +454,7 @@ export const RescheduleRequestsPage: React.FC = () => {
                       {req.proposedStartTime} - {req.proposedEndTime}
                     </p>
                     <p className="font-body-sm text-on-surface tabular-nums">
-                      Ngày {req.proposedDate} • Chỗ hiện tại: {proposedBooked}/{proposedCap}
+                      Ngày {formatDateVN(req.proposedDate)} • Chỗ hiện tại: {proposedBooked}/{proposedCap}
                     </p>
                   </div>
 
@@ -539,11 +539,11 @@ export const RescheduleRequestsPage: React.FC = () => {
                                   </span>
                                 ) : p.contactStatus === 'AGREED_MOVE' ? (
                                   <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label-sm font-bold">
-                                    Đồng ý • {p.resolvedSlotSummary}
+                                    Đồng ý • {formatDateVN(p.resolvedSlotSummary)}
                                   </span>
                                 ) : p.contactStatus === 'DECLINED_OTHER_SLOT' ? (
                                   <span className="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm font-bold">
-                                    Khung khác • {p.resolvedSlotSummary}
+                                    Khung khác • {formatDateVN(p.resolvedSlotSummary)}
                                   </span>
                                 ) : (
                                   <span className="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm font-bold">
@@ -625,7 +625,7 @@ export const RescheduleRequestsPage: React.FC = () => {
                                   )}
                                   {p.updatedAt && (
                                     <span className="ml-2 text-xs text-outline">
-                                      • Cập nhật {p.updatedAt} bởi {p.updatedBy}
+                                      • Cập nhật {formatDateVN(p.updatedAt)} bởi {p.updatedBy}
                                     </span>
                                   )}
                                 </p>
@@ -647,12 +647,12 @@ export const RescheduleRequestsPage: React.FC = () => {
                     {req.history.map((h) => (
                       <div key={h.id} className="text-body-sm flex items-start gap-2">
                         <span className="font-mono text-xs text-outline tabular-nums shrink-0 mt-0.5">
-                          {h.timestamp}
+                          {formatDateVN(h.timestamp)}
                         </span>
                         <div>
                           <strong className="text-on-surface">{h.action}</strong>{' '}
                           <span className="text-on-surface-variant">({h.actorName}):</span>{' '}
-                          <span className="text-on-surface-variant">{h.detail}</span>
+                          <span className="text-on-surface-variant">{formatDateVN(h.detail)}</span>
                         </div>
                       </div>
                     ))}
@@ -680,12 +680,12 @@ export const RescheduleRequestsPage: React.FC = () => {
               <strong>{confirmMoveTarget.patient.appointmentCode}</strong>) đã đồng ý chuyển từ{' '}
               <strong>
                 {confirmMoveTarget.req.oldStartTime} - {confirmMoveTarget.req.oldEndTime} (
-                {confirmMoveTarget.req.oldDate})
+                {formatDateVN(confirmMoveTarget.req.oldDate)})
               </strong>{' '}
               sang khung mới{' '}
               <strong className="text-primary">
                 {confirmMoveTarget.req.proposedStartTime} - {confirmMoveTarget.req.proposedEndTime} (
-                {confirmMoveTarget.req.proposedDate})
+                {formatDateVN(confirmMoveTarget.req.proposedDate)})
               </strong>
               ?
             </p>
@@ -772,7 +772,7 @@ export const RescheduleRequestsPage: React.FC = () => {
                           isSelected ? 'text-primary-fixed' : 'text-on-surface-variant'
                         }`}
                       >
-                        {slot.date} • {doc?.fullName}
+                        {formatDateVN(slot.date)} • {doc?.fullName}
                       </p>
                     </button>
                   );

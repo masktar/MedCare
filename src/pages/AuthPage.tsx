@@ -84,116 +84,25 @@ export const AuthPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-surface text-on-surface flex items-center justify-center p-space-md lg:p-space-xl">
-      <div className="w-full max-w-6xl bg-surface-container-lowest rounded-2xl shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[680px]">
-        {/* Left Clinical Brand Panel */}
-        <div className="lg:col-span-5 bg-gradient-to-br from-primary to-primary-container text-on-primary p-space-lg lg:p-space-xl flex flex-col justify-between relative overflow-hidden">
-          <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none" />
-          <div className="absolute -bottom-24 -left-16 w-72 h-72 rounded-full bg-primary-fixed/15 blur-2xl pointer-events-none" />
-
-          <div className="relative z-10 flex flex-col gap-space-lg">
-            <div className="flex items-center gap-space-sm">
-              <div className="w-11 h-11 rounded-xl bg-white/15 backdrop-blur-md flex items-center justify-center">
-                <span className="material-symbols-outlined text-[28px] text-white">
-                  local_hospital
-                </span>
-              </div>
-              <div className="flex flex-col">
-                <span className="font-headline-sm text-headline-sm text-white font-bold tracking-tight">
-                  MedCare
-                </span>
-                <span className="font-label-sm text-label-sm text-primary-fixed">
-                  Hệ thống Y tế Thông minh
-                </span>
-              </div>
-            </div>
-
-            <div className="flex flex-col gap-space-sm pt-space-sm">
-              <h1 className="font-headline-lg text-headline-lg text-white leading-tight">
-                Chăm sóc sức khỏe chủ động, kết nối tức thì.
-              </h1>
-              <p className="font-body-md text-body-md text-primary-fixed/90 leading-relaxed">
-                Cổng đặt lịch khám 30 phút chuẩn hóa và điều phối phòng khám — đồng bộ minh bạch giữa Người bệnh, Bác sĩ và Nhân viên điều phối.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-space-md pt-space-sm">
-              <div className="flex items-start gap-space-sm">
-                <div className="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px]">calendar_month</span>
-                </div>
-                <div>
-                  <p className="font-label-lg text-label-lg font-semibold text-white">
-                    Khung khám 30 phút • Tối đa 3 người bệnh
-                  </p>
-                  <p className="font-body-sm text-body-sm text-primary-fixed/80">
-                    Tự động kiểm soát giờ đệm 15 phút và cập nhật chỗ trống theo thời gian thực.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-space-sm">
-                <div className="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px]">stethoscope</span>
-                </div>
-                <div>
-                  <p className="font-label-lg text-label-lg font-semibold text-white">
-                    Bác sĩ chủ động đề xuất đổi lịch
-                  </p>
-                  <p className="font-body-sm text-body-sm text-primary-fixed/80">
-                    Tạm ngừng nhận lịch mới ở khung cũ, không tự ý đổi giờ của người bệnh.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-space-sm">
-                <div className="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px]">support_agent</span>
-                </div>
-                <div>
-                  <p className="font-label-lg text-label-lg font-semibold text-white">
-                    Nhân viên liên hệ &amp; xử lý từng bệnh nhân
-                  </p>
-                  <p className="font-body-sm text-body-sm text-primary-fixed/80">
-                    Chỉ chuyển hoặc hủy khi bệnh nhân xác nhận, lưu vết lịch sử đầy đủ.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-space-sm">
-                <div className="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px]">verified_user</span>
-                </div>
-                <div>
-                  <p className="font-label-lg text-label-lg font-semibold text-white">
-                    Phân quyền 3 vai trò độc lập
-                  </p>
-                  <p className="font-body-sm text-body-sm text-primary-fixed/80">
-                    Tách biệt Người bệnh (PATIENT), Bác sĩ (DOCTOR) và Nhân viên (STAFF).
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="relative z-10 mt-space-lg pt-space-md border-t border-white/15 flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <span className="material-symbols-outlined text-[20px] text-primary-fixed">
-                support_agent
-              </span>
-              <span className="font-body-sm text-body-sm text-primary-fixed">
-                Tổng đài hỗ trợ y tế 24/7
-              </span>
-            </div>
-            <span className="font-title-md text-title-md font-bold text-white tabular-nums">
-              1900 6868
-            </span>
-          </div>
+    <div className="min-h-screen bg-surface text-on-surface flex flex-col p-space-md lg:p-space-xl">
+      {/* Top-Left Logo */}
+      <div className="flex items-center gap-space-sm self-start mb-space-lg">
+        <div className="w-11 h-11 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-sm">
+          <span className="material-symbols-outlined text-[26px]">local_hospital</span>
         </div>
+        <div className="flex flex-col">
+          <span className="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">
+            MedCare
+          </span>
+          <span className="font-label-sm text-label-sm text-on-surface-variant">
+            Hệ thống Y tế Thông minh
+          </span>
+        </div>
+      </div>
 
-        {/* Right Auth Panel */}
-        <div className="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-center">
-          {/* Mode Tabs */}
+      {/* Centered Auth Card */}
+      <div className="w-full max-w-xl m-auto bg-surface-container-lowest rounded-2xl shadow-lg p-space-lg lg:p-space-xl flex flex-col justify-center">
+        {/* Mode Tabs */}
           <div className="flex items-center gap-2 p-1 rounded-xl bg-surface-container-low mb-space-lg">
             <button
               type="button"
@@ -356,7 +265,7 @@ export const AuthPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="flex items-center justify-between flex-wrap gap-2">
+              <div className="flex items-center justify-between">
                 <label className="inline-flex items-center gap-2 cursor-pointer text-body-sm text-on-surface-variant">
                   <input
                     type="checkbox"
@@ -366,41 +275,6 @@ export const AuthPage: React.FC = () => {
                   />
                   <span>Ghi nhớ đăng nhập</span>
                 </label>
-
-                <div className="flex items-center gap-2 flex-wrap">
-                  <span className="font-label-sm text-on-surface-variant">Điền nhanh:</span>
-                  <button
-                    type="button"
-                    onClick={() => handleRoleChange('PATIENT', 'leminhtuan92')}
-                    className="font-label-sm font-semibold text-primary hover:underline"
-                  >
-                    leminhtuan92
-                  </button>
-                  <span className="text-outline-variant">·</span>
-                  <button
-                    type="button"
-                    onClick={() => handleRoleChange('DOCTOR', 'bs.nguyenvanan')}
-                    className="font-label-sm font-semibold text-emerald-700 hover:underline"
-                  >
-                    bs.nguyenvanan
-                  </button>
-                  <span className="text-outline-variant">·</span>
-                  <button
-                    type="button"
-                    onClick={() => handleRoleChange('DOCTOR', 'bs.lananh')}
-                    className="font-label-sm font-semibold text-emerald-700 hover:underline"
-                  >
-                    bs.lananh
-                  </button>
-                  <span className="text-outline-variant">·</span>
-                  <button
-                    type="button"
-                    onClick={() => handleRoleChange('STAFF', 'letan.linh')}
-                    className="font-label-sm font-semibold text-secondary hover:underline"
-                  >
-                    letan.linh
-                  </button>
-                </div>
               </div>
 
               {errorMsg && (
@@ -412,47 +286,11 @@ export const AuthPage: React.FC = () => {
 
               <button
                 type="submit"
-                className={`w-full h-12 rounded-xl font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-2 ${
-                  role === 'PATIENT'
-                    ? 'bg-primary hover:bg-primary-container text-on-primary'
-                    : role === 'DOCTOR'
-                      ? 'bg-emerald-700 hover:bg-emerald-800 text-white'
-                      : 'bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary'
-                }`}
+                className="w-full h-12 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined text-[20px]">login</span>
-                <span>
-                  {role === 'PATIENT'
-                    ? 'Đăng nhập Phân hệ Người bệnh'
-                    : role === 'DOCTOR'
-                      ? 'Đăng nhập Cổng Bác sĩ'
-                      : 'Đăng nhập Phân hệ Nhân viên'}
-                </span>
+                <span>Đăng nhập</span>
               </button>
-
-              <div className="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-2.5 text-body-sm text-on-surface-variant">
-                <span className="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">
-                  info
-                </span>
-                <div>
-                  {role === 'PATIENT' ? (
-                    <span>
-                      Tài khoản mẫu Người bệnh: <strong className="text-on-surface">leminhtuan92</strong>{' '}
-                      (Lê Minh Tuấn — Mã BN-10029). Đặt lịch 30 phút, theo dõi, đổi/hủy lịch và cập nhật hồ sơ.
-                    </span>
-                  ) : role === 'DOCTOR' ? (
-                    <span>
-                      Tài khoản mẫu Bác sĩ: <strong className="text-on-surface">bs.nguyenvanan</strong> (BS. CKII Nguyễn Văn An) hoặc{' '}
-                      <strong className="text-on-surface">bs.lananh</strong> (BS. CKII Nguyễn Thị Lan Anh). Chỉ xem lịch của mình &amp; đề xuất đổi lịch.
-                    </span>
-                  ) : (
-                    <span>
-                      Tài khoản mẫu Nhân viên: <strong className="text-on-surface">letan.linh</strong>{' '}
-                      (Nguyễn Ngọc Linh) hoặc <strong className="text-on-surface">dieuphoi.minh</strong>. Quản lý Check-in, Yêu cầu đổi lịch BS, Khung khám &amp; Chuyên khoa.
-                    </span>
-                  )}
-                </div>
-              </div>
             </form>
           ) : (
             <form onSubmit={handleRegisterSubmit} className="flex flex-col gap-space-sm">
@@ -617,7 +455,6 @@ export const AuthPage: React.FC = () => {
               </button>
             </form>
           )}
-        </div>
       </div>
     </div>
   );

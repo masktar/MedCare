@@ -18,6 +18,7 @@ import {
   DEFAULT_SLOT_CAPACITY,
   findDoctorBufferViolation,
   findDoctorOverlapSlot,
+  formatDateVN,
   getDefaultRouteForRole,
   isPastDateTime,
   isRouteAllowedForRole,
@@ -520,7 +521,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (conflicting) {
       return {
         ok: false,
-        error: `Bạn đã có lịch hẹn ${conflicting.code} trùng khung giờ (${conflicting.startTime} - ${conflicting.endTime}) vào ngày ${conflicting.date}. Mỗi người bệnh không được giữ 2 lịch hẹn trùng thời gian.`,
+        error: `Bạn đã có lịch hẹn ${conflicting.code} trùng khung giờ (${conflicting.startTime} - ${conflicting.endTime}) vào ngày ${formatDateVN(conflicting.date)}. Mỗi người bệnh không được giữ 2 lịch hẹn trùng thời gian.`,
       };
     }
 
@@ -552,7 +553,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           timestamp: nowTimestamp(),
           actor: `${input.patientName.trim()} (Người bệnh)`,
           action: 'Đặt lịch khám mới',
-          detail: `Tạo lịch hẹn ${newCode} với ${doctor.fullName} (${slot.startTime} - ${slot.endTime}, ${slot.date}).`,
+          detail: `Tạo lịch hẹn ${newCode} với ${doctor.fullName} (${slot.startTime} - ${slot.endTime}, ${formatDateVN(slot.date)}).`,
           tone: 'primary',
         },
       ],
@@ -569,7 +570,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         {
           id: `noti-${Date.now()}`,
           title: `Đặt lịch thành công (${newCode})`,
-          message: `${doctor.fullName} • ${slot.startTime} - ${slot.endTime} ngày ${slot.date}.`,
+          message: `${doctor.fullName} • ${slot.startTime} - ${slot.endTime} ngày ${formatDateVN(slot.date)}.`,
           time: 'Vừa xong',
           read: false,
           tone: 'success',
@@ -638,8 +639,8 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       };
     }
 
-    const oldRange = `${apt.startTime} - ${apt.endTime} (${apt.date})`;
-    const newRange = `${newSlot.startTime} - ${newSlot.endTime} (${newSlot.date})`;
+    const oldRange = `${apt.startTime} - ${apt.endTime} (${formatDateVN(apt.date)})`;
+    const newRange = `${newSlot.startTime} - ${newSlot.endTime} (${formatDateVN(newSlot.date)})`;
 
     setState((prev) => ({
       ...prev,
@@ -901,7 +902,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (conflict) {
       return {
         ok: false,
-        error: `Phát hiện trùng lịch! ${doctor.fullName} (${doctor.code}) đã có khung giờ ${conflict.startTime} - ${conflict.endTime} trong ngày ${input.date}.`,
+        error: `Phát hiện trùng lịch! ${doctor.fullName} (${doctor.code}) đã có khung giờ ${conflict.startTime} - ${conflict.endTime} trong ngày ${formatDateVN(input.date)}.`,
       };
     }
 
@@ -1000,7 +1001,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       if (conflict) {
         return {
           ok: false,
-          error: `Trùng lịch với khung ${conflict.startTime} - ${conflict.endTime} của bác sĩ trong ngày ${nextDate}.`,
+          error: `Trùng lịch với khung ${conflict.startTime} - ${conflict.endTime} của bác sĩ trong ngày ${formatDateVN(nextDate)}.`,
         };
       }
 
@@ -1289,7 +1290,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           actorRole: 'DOCTOR',
           actorName: doctor?.fullName || 'Bác sĩ',
           action: 'Tạo yêu cầu đổi lịch (PENDING)',
-          detail: `Đề xuất chuyển khung ${slot.date} (${slot.startTime} - ${slot.endTime}) sang ${proposedDate} (${proposedStartTime} - ${proposedEndTime}). Lý do: ${reason.trim()}.`,
+          detail: `Đề xuất chuyển khung ${formatDateVN(slot.date)} (${slot.startTime} - ${slot.endTime}) sang ${formatDateVN(proposedDate)} (${proposedStartTime} - ${proposedEndTime}). Lý do: ${reason.trim()}.`,
         },
         {
           id: `rh-${Date.now()}-2`,
@@ -1312,7 +1313,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         {
           id: `noti-${Date.now()}`,
           title: `Đề xuất đổi lịch mới từ ${doctor?.fullName || 'Bác sĩ'} (${reqCode})`,
-          message: `Xin chuyển khung ${slot.startTime} - ${slot.endTime} (${slot.date}) sang ${proposedStartTime} - ${proposedEndTime} (${proposedDate}). Có ${affectedAppointments.length} bệnh nhân cần liên hệ.`,
+          message: `Xin chuyển khung ${slot.startTime} - ${slot.endTime} (${formatDateVN(slot.date)}) sang ${proposedStartTime} - ${proposedEndTime} (${formatDateVN(proposedDate)}). Có ${affectedAppointments.length} bệnh nhân cần liên hệ.`,
           time: 'Vừa xong',
           read: false,
           tone: 'warning',
@@ -1529,7 +1530,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   timestamp: ts,
                   actor: `${currentStaff.fullName} (Nhân viên điều phối)`,
                   action: `Chuyển lịch theo đề xuất BS (${req.code})`,
-                  detail: `Đã liên hệ BN (${apt.patientPhone}) đồng ý chuyển từ ${req.oldStartTime}-${req.oldEndTime} (${req.oldDate}) sang ${proposedSlot!.startTime}-${proposedSlot!.endTime} (${proposedSlot!.date}).${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`,
+                  detail: `Đã liên hệ BN (${apt.patientPhone}) đồng ý chuyển từ ${req.oldStartTime}-${req.oldEndTime} (${formatDateVN(req.oldDate)}) sang ${proposedSlot!.startTime}-${proposedSlot!.endTime} (${formatDateVN(proposedSlot!.date)}).${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`,
                   tone: 'warning',
                 },
               ],
@@ -1538,7 +1539,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       );
 
       resolvedSlotId = proposedSlot.id;
-      resolvedSlotSummary = `${proposedSlot.date} • ${proposedSlot.startTime} - ${proposedSlot.endTime}`;
+      resolvedSlotSummary = `${formatDateVN(proposedSlot.date)} • ${proposedSlot.startTime} - ${proposedSlot.endTime}`;
       historyAction = `BN ${apt.patientName} đồng ý chuyển sang khung đề xuất`;
       historyDetail = `Đã chuyển lịch ${apt.code} (SĐT ${apt.patientPhone}) sang ${resolvedSlotSummary}.${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`;
     } else if (decision === 'DECLINED_OTHER_SLOT') {
@@ -1606,7 +1607,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   timestamp: ts,
                   actor: `${currentStaff.fullName} (Nhân viên điều phối)`,
                   action: `Chuyển khung thay thế (${req.code})`,
-                  detail: `BN không thuận tiện khung đề xuất; đã thống nhất chuyển ${apt.code} sang ${altSlot.startTime}-${altSlot.endTime} (${altSlot.date}) với ${altDoc?.fullName || 'Bác sĩ'}.${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`,
+                  detail: `BN không thuận tiện khung đề xuất; đã thống nhất chuyển ${apt.code} sang ${altSlot.startTime}-${altSlot.endTime} (${formatDateVN(altSlot.date)}) với ${altDoc?.fullName || 'Bác sĩ'}.${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`,
                   tone: 'warning',
                 },
               ],
@@ -1615,7 +1616,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       );
 
       resolvedSlotId = altSlot.id;
-      resolvedSlotSummary = `${altSlot.date} • ${altSlot.startTime} - ${altSlot.endTime} (${altDoc?.code || ''})`;
+      resolvedSlotSummary = `${formatDateVN(altSlot.date)} • ${altSlot.startTime} - ${altSlot.endTime} (${altDoc?.code || ''})`;
       historyAction = `BN ${apt.patientName} chuyển sang khung thay thế khác`;
       historyDetail = `Chuyển ${apt.code} (SĐT ${apt.patientPhone}) sang ${resolvedSlotSummary}.${cleanNote ? ` Ghi chú: ${cleanNote}` : ''}`;
     } else {
@@ -1726,7 +1727,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
             {
               id: `noti-${Date.now()}`,
               title: `Hoàn tất yêu cầu đổi lịch ${req.code}`,
-              message: `Nhân viên ${currentStaff.fullName} đã xử lý xong toàn bộ bệnh nhân cho đề xuất chuyển sang ${req.proposedStartTime} - ${req.proposedEndTime} (${req.proposedDate}).`,
+              message: `Nhân viên ${currentStaff.fullName} đã xử lý xong toàn bộ bệnh nhân cho đề xuất chuyển sang ${req.proposedStartTime} - ${req.proposedEndTime} (${formatDateVN(req.proposedDate)}).`,
               time: 'Vừa xong',
               read: false,
               tone: 'success',
@@ -1852,7 +1853,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   actorRole: 'STAFF',
                   actorName: currentStaff.fullName,
                   action: 'Phê duyệt & Hoàn tất đổi lịch (COMPLETED)',
-                  detail: `Đã đóng khung cũ và mở khung mới ${req.proposedDate} (${req.proposedStartTime} - ${req.proposedEndTime}).`,
+                  detail: `Đã đóng khung cũ và mở khung mới ${formatDateVN(req.proposedDate)} (${req.proposedStartTime} - ${req.proposedEndTime}).`,
                 },
               ],
             }
@@ -1862,7 +1863,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         {
           id: `noti-${Date.now()}`,
           title: `Yêu cầu đổi lịch ${req.code} đã hoàn tất`,
-          message: `Lịch khám mới ${req.proposedStartTime} - ${req.proposedEndTime} (${req.proposedDate}) đã được áp dụng.`,
+          message: `Lịch khám mới ${req.proposedStartTime} - ${req.proposedEndTime} (${formatDateVN(req.proposedDate)}) đã được áp dụng.`,
           time: 'Vừa xong',
           read: false,
           tone: 'success',

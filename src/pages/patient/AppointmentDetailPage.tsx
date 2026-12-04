@@ -6,7 +6,7 @@ import {
 import { Avatar } from '../../components/Avatar';
 import { useClinic } from '../../context/ClinicContext';
 import { CLINIC_BUILDING_URL } from '../../data/seedData';
-import { isPastDateTime } from '../../services/scheduleRules';
+import { formatDateVN, isPastDateTime } from '../../services/scheduleRules';
 import { renderStatusBadge } from './MyAppointmentsPage';
 
 export const AppointmentDetailPage: React.FC = () => {
@@ -90,7 +90,7 @@ export const AppointmentDetailPage: React.FC = () => {
             >
               {patientAppointments.map((a) => (
                 <option key={a.id} value={a.id}>
-                  {a.code} • {a.date} ({a.status})
+                  {a.code} • {formatDateVN(a.date)} ({a.status})
                 </option>
               ))}
             </select>
@@ -133,7 +133,7 @@ export const AppointmentDetailPage: React.FC = () => {
                 <span>Mã lịch hẹn: {appointment.code}</span>
               </span>
               <span className="font-body-sm text-on-surface-variant">
-                {specialty?.name} • Tạo lúc {appointment.createdAt}
+                {specialty?.name} • Tạo lúc {formatDateVN(appointment.createdAt)}
               </span>
             </div>
             <h1 className="font-headline-md text-headline-md text-on-surface mt-2">
@@ -150,7 +150,7 @@ export const AppointmentDetailPage: React.FC = () => {
               Ngày khám
             </span>
             <span className="font-title-lg text-title-lg text-on-surface font-bold tabular-nums mt-0.5 block">
-              {appointment.date}
+              {formatDateVN(appointment.date)}
             </span>
           </div>
           <div className="p-space-md rounded-xl bg-surface-container-low">
@@ -174,7 +174,7 @@ export const AppointmentDetailPage: React.FC = () => {
               Thời điểm đặt (created_at)
             </span>
             <span className="font-title-md text-title-md text-on-surface font-bold tabular-nums mt-0.5 block">
-              {appointment.createdAt}
+              {formatDateVN(appointment.createdAt)}
             </span>
           </div>
         </div>
@@ -322,10 +322,10 @@ export const AppointmentDetailPage: React.FC = () => {
                       {ev.action}
                     </p>
                     <p className="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
-                      {ev.detail}
+                      {formatDateVN(ev.detail)}
                     </p>
                     <p className="font-label-sm text-label-sm text-outline mt-1 tabular-nums">
-                      {ev.timestamp} • {ev.actor}
+                      {formatDateVN(ev.timestamp)} • {ev.actor}
                     </p>
                   </div>
                 );
