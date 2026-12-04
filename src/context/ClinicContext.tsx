@@ -141,7 +141,7 @@ interface ClinicContextValue {
   toasts: ToastMessage[];
   conflictingSlotIds: Set<string>;
   navigate: (route: AppRoute, appointmentId?: string) => void;
-  login: (role: UserRole, username: string, password: string) => ActionResult;
+  login: (username: string, password: string) => ActionResult;
   registerPatient: (input: {
     fullName: string;
     birthYear: number;
@@ -348,76 +348,60 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }));
   };
 
-  const login = (role: UserRole, username: string, password: string): ActionResult => {
+  const login = (username: string, password: string): ActionResult => {
     const cleanUser = username.trim().toLowerCase();
     if (!cleanUser || !password.trim()) {
       return { ok: false, error: 'Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu.' };
     }
 
-    if (role === 'PATIENT') {
-      const found =
-        state.patients.find((p) => p.username.toLowerCase() === cleanUser) ??
-        (cleanUser === 'leminhtuan92' ? state.patients[0] : undefined);
-      if (!found) {
-        return {
-          ok: false,
-          error:
-            'Không tìm thấy tài khoản người bệnh. Bạn có thể dùng tài khoản demo: leminhtuan92.',
-        };
-      }
+    const foundStaff =
+      state.staffList.find((s) => s.username.toLowerCase() === cleanUser) ??
+      (cleanUser === 'admin' ? state.staffList[0] : undefined);
+    if (foundStaff) {
       setState((prev) => ({
         ...prev,
         isAuthenticated: true,
-        activeRole: 'PATIENT',
-        activeRoute: 'booking',
-        currentPatientId: found.id,
+        activeRole: 'STAFF',
+        activeRoute: 'reception',
+        currentStaffId: foundStaff.id,
       }));
-      showToast(`Chào mừng ${found.fullName} quay trở lại MedCare!`);
+      showToast(`Đã đăng nhập phân hệ Nhân viên điều phối (${foundStaff.fullName})`);
       return { ok: true };
     }
 
-    if (role === 'DOCTOR') {
-      const foundAcc =
-        state.doctorAccounts.find((da) => da.username.toLowerCase() === cleanUser) ??
-        (cleanUser === 'bs.nguyenvanan' ? state.doctorAccounts[0] : undefined);
-      if (!foundAcc) {
-        return {
-          ok: false,
-          error:
-            'Không tìm thấy tài khoản bác sĩ. Hãy thử: bs.nguyenvanan hoặc bs.lananh.',
-        };
-      }
-      const docProfile = state.doctors.find((d) => d.id === foundAcc.doctorId);
+    const foundDoctorAcc = state.doctorAccounts.find(
+      (da) => da.username.toLowerCase() === cleanUser
+    );
+    if (foundDoctorAcc) {
+      const docProfile = state.doctors.find((d) => d.id === foundDoctorAcc.doctorId);
       setState((prev) => ({
         ...prev,
         isAuthenticated: true,
         activeRole: 'DOCTOR',
         activeRoute: 'doctor-schedule',
-        currentDoctorId: foundAcc.doctorId,
+        currentDoctorId: foundDoctorAcc.doctorId,
       }));
-      showToast(`Đã đăng nhập Cổng Bác sĩ (${docProfile?.fullName || foundAcc.username})`);
+      showToast(`Đã đăng nhập Cổng Bác sĩ (${docProfile?.fullName || foundDoctorAcc.username})`);
       return { ok: true };
     }
 
-    const foundStaff =
-      state.staffList.find((s) => s.username.toLowerCase() === cleanUser) ??
-      (cleanUser === 'letan.linh' || cleanUser === 'admin' ? state.staffList[0] : undefined);
-    if (!foundStaff) {
-      return {
-        ok: false,
-        error:
-          'Tài khoản nhân viên không hợp lệ. Vui lòng thử tài khoản demo: letan.linh.',
-      };
+    const foundPatient = state.patients.find((p) => p.username.toLowerCase() === cleanUser);
+    if (foundPatient) {
+      setState((prev) => ({
+        ...prev,
+        isAuthenticated: true,
+        activeRole: 'PATIENT',
+        activeRoute: 'booking',
+        currentPatientId: foundPatient.id,
+      }));
+      showToast(`Chào mừng ${foundPatient.fullName} quay trở lại MedCare!`);
+      return { ok: true };
     }
-    setState((prev) => ({
-      ...prev,
-      isAuthenticated: true,
-      activeRole: 'STAFF',
-      activeRoute: 'reception',
-      currentStaffId: foundStaff.id,
-    }));
-    showToast(`Đã đăng nhập phân hệ Nhân viên điều phối (${foundStaff.fullName})`);
-    return { ok: true };
+
+    return {
+      ok: false,
+      error: 'Tên đăng nhập hoặc mật khẩu không chính xác.',
+    };
   };
 
   const registerPatient: ClinicContextValue['registerPatient'] = (input) => {

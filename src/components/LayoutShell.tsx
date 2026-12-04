@@ -219,47 +219,6 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
             </div>
           ))}
         </nav>
-
-        {/* Bottom Portal Role Badge + Quick Switch (Demo RBAC switcher) */}
-        <div className="px-space-md pt-space-sm border-t border-surface-container flex flex-col gap-1.5">
-          <div className="flex items-center justify-between gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
-            <div className="flex items-center gap-1.5 min-w-0">
-              <span className="material-symbols-outlined text-[16px] text-primary shrink-0">
-                {activeRole === 'PATIENT'
-                  ? 'badge'
-                  : activeRole === 'DOCTOR'
-                    ? 'stethoscope'
-                    : 'verified_user'}
-              </span>
-              <span className="font-semibold truncate">
-                {activeRole === 'PATIENT'
-                  ? 'Vai trò: PATIENT'
-                  : activeRole === 'DOCTOR'
-                    ? 'Vai trò: DOCTOR'
-                    : 'Vai trò: STAFF'}
-              </span>
-            </div>
-          </div>
-
-          <div className="flex flex-col gap-1">
-            {otherRoles.map((opt) => (
-              <button
-                key={opt.role}
-                type="button"
-                onClick={() => switchPortalRole(opt.role)}
-                className="w-full flex items-center justify-between gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-primary font-label-md text-label-md font-semibold transition-colors border border-outline-variant/30"
-              >
-                <span className="flex items-center gap-1.5 truncate">
-                  <span className="material-symbols-outlined text-[15px]">{opt.icon}</span>
-                  <span className="truncate">{opt.label}</span>
-                </span>
-                <span className="material-symbols-outlined text-[15px] opacity-70">
-                  arrow_forward
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
       </aside>
 
       {/* Main Content Container */}
