@@ -87,7 +87,7 @@ export const RescheduleModal: React.FC<RescheduleModalProps> = ({
               Khung giờ còn chỗ trống:
             </p>
             <span className="font-label-sm text-label-sm text-primary bg-primary-fixed px-space-sm py-space-xs rounded-full font-medium">
-              Chỉ hiển thị slot khả dụng
+              Chỉ hiển thị khung giờ khả dụng
             </span>
           </div>
 

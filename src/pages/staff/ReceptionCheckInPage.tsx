@@ -74,11 +74,8 @@ export const ReceptionCheckInPage: React.FC = () => {
             <span className="uppercase tracking-wider">Quầy Lễ tân 01 • Ca sáng</span>
           </div>
           <h1 className="font-headline-md text-headline-md text-on-surface mt-1">
-            Bàn Tiếp nhận &amp; Check-in Người bệnh
+            Bàn Tiếp nhận Người bệnh
           </h1>
-          <p className="font-body-md text-body-md text-on-surface-variant mt-0.5">
-            Xác nhận người bệnh có mặt (BOOKED → ARRIVED) và hoàn tất phiên khám (ARRIVED → COMPLETED).
-          </p>
         </div>
 
         <div className="flex items-center gap-space-md bg-surface-container-low px-space-md py-space-sm rounded-xl self-start md:self-auto">
@@ -165,7 +162,7 @@ export const ReceptionCheckInPage: React.FC = () => {
           <p className="font-headline-lg text-headline-lg text-on-surface font-bold mt-1 tabular-nums">
             {counts.BOOKED}
           </p>
-          <span className="font-label-sm text-emerald-700 font-semibold">BOOKED</span>
+          <span className="font-label-sm text-emerald-700 font-semibold">Đã đặt</span>
         </button>
 
         <button
@@ -184,7 +181,7 @@ export const ReceptionCheckInPage: React.FC = () => {
           <p className="font-headline-lg text-headline-lg text-primary font-bold mt-1 tabular-nums">
             {counts.ARRIVED}
           </p>
-          <span className="font-label-sm text-primary font-semibold">ARRIVED</span>
+          <span className="font-label-sm text-primary font-semibold">Đã đến</span>
         </button>
 
         <button
@@ -203,7 +200,7 @@ export const ReceptionCheckInPage: React.FC = () => {
           <p className="font-headline-lg text-headline-lg text-secondary font-bold mt-1 tabular-nums">
             {counts.COMPLETED}
           </p>
-          <span className="font-label-sm text-secondary font-semibold">COMPLETED</span>
+          <span className="font-label-sm text-secondary font-semibold">Hoàn thành</span>
         </button>
 
         <button
@@ -222,7 +219,7 @@ export const ReceptionCheckInPage: React.FC = () => {
           <p className="font-headline-lg text-headline-lg text-error font-bold mt-1 tabular-nums">
             {counts.CANCELLED}
           </p>
-          <span className="font-label-sm text-error font-semibold">CANCELLED</span>
+          <span className="font-label-sm text-error font-semibold">Đã hủy</span>
         </button>
       </section>
 
@@ -264,10 +261,10 @@ export const ReceptionCheckInPage: React.FC = () => {
           {(
             [
               { id: 'ALL', label: 'Tất cả' },
-              { id: 'BOOKED', label: 'BOOKED' },
-              { id: 'ARRIVED', label: 'ARRIVED' },
-              { id: 'COMPLETED', label: 'COMPLETED' },
-              { id: 'CANCELLED', label: 'CANCELLED' },
+              { id: 'BOOKED', label: 'Đã đặt' },
+              { id: 'ARRIVED', label: 'Đã đến' },
+              { id: 'COMPLETED', label: 'Hoàn thành' },
+              { id: 'CANCELLED', label: 'Đã hủy' },
             ] as const
           ).map((tab) => (
             <button

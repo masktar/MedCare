@@ -451,10 +451,10 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }));
     showToast(
       role === 'PATIENT'
-        ? 'Đã chuyển sang Phân hệ Người bệnh (PATIENT)'
+        ? 'Đã chuyển sang Phân hệ Người bệnh'
         : role === 'DOCTOR'
-          ? 'Đã chuyển sang Phân hệ Bác sĩ (DOCTOR)'
-          : 'Đã chuyển sang Phân hệ Nhân viên y tế (STAFF)',
+          ? 'Đã chuyển sang Phân hệ Bác sĩ'
+          : 'Đã chuyển sang Phân hệ Nhân viên y tế',
       'info'
     );
   };
@@ -575,7 +575,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (apt.status !== 'BOOKED') {
       return {
         ok: false,
-        error: 'Chỉ được đổi lịch đối với lịch hẹn ở trạng thái BOOKED (Đã đặt).',
+        error: 'Chỉ được đổi lịch đối với lịch hẹn ở trạng thái Đã đặt.',
       };
     }
     if (isPastDateTime(apt.date, apt.startTime)) {
@@ -673,7 +673,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (apt.status !== 'BOOKED') {
       return {
         ok: false,
-        error: 'Chỉ được hủy lịch hẹn ở trạng thái BOOKED (Đã đặt).',
+        error: 'Chỉ được hủy lịch hẹn ở trạng thái Đã đặt.',
       };
     }
     if (isPastDateTime(apt.date, apt.startTime)) {
@@ -701,7 +701,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   id: `ev-${Date.now()}`,
                   timestamp: nowTimestamp(),
                   actor: `${a.patientName} (Người bệnh)`,
-                  action: 'Hủy lịch hẹn (CANCELLED)',
+                  action: 'Hủy lịch hẹn',
                   detail: `Lý do: ${fullReason}. Hệ thống đã hoàn trả 1 chỗ về khung giờ.`,
                   tone: 'error',
                 },
@@ -722,12 +722,21 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const apt = state.appointments.find((a) => a.id === appointmentId);
     if (!apt) return { ok: false, error: 'Không tìm thấy lịch hẹn.' };
 
+    const statusLabelVN =
+      status === 'ARRIVED'
+        ? 'Đã đến'
+        : status === 'COMPLETED'
+          ? 'Hoàn thành'
+          : status === 'CANCELLED'
+            ? 'Đã hủy'
+            : 'Đã đặt';
+
     const actionLabel =
       status === 'ARRIVED'
-        ? 'Xác nhận người bệnh đã đến (ARRIVED)'
+        ? 'Tiếp nhận khám'
         : status === 'COMPLETED'
-          ? 'Hoàn thành phiên khám (COMPLETED)'
-          : `Cập nhật trạng thái (${status})`;
+          ? 'Hoàn thành phiên khám'
+          : `Cập nhật trạng thái (${statusLabelVN})`;
 
     setState((prev) => ({
       ...prev,
@@ -743,7 +752,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   timestamp: nowTimestamp(),
                   actor: `${currentStaff.fullName} (Lễ tân / Điều phối)`,
                   action: actionLabel,
-                  detail: `Cập nhật trạng thái lịch hẹn ${a.code} thành ${status}.`,
+                  detail: `Cập nhật trạng thái lịch hẹn ${a.code} thành ${statusLabelVN}.`,
                   tone: 'secondary',
                 },
               ],
@@ -754,7 +763,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
     showToast(
       status === 'ARRIVED'
-        ? `Đã check-in người bệnh ${apt.patientName} (${apt.code})`
+        ? `Đã xác nhận tiếp nhận người bệnh ${apt.patientName} (${apt.code})`
         : `Đã hoàn thành khám cho ${apt.patientName} (${apt.code})`
     );
     return { ok: true };
@@ -1058,7 +1067,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (target.pendingRescheduleRequestId) {
       return {
         ok: false,
-        error: 'Khung giờ đang gắn với yêu cầu đổi lịch PENDING, không thể xóa.',
+        error: 'Khung giờ đang gắn với yêu cầu đổi lịch chờ xử lý, không thể xóa.',
       };
     }
     setState((prev) => ({
@@ -1153,7 +1162,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (slot.pendingRescheduleRequestId) {
       return {
         ok: false,
-        error: 'Khung khám này đã có một yêu cầu đổi lịch đang ở trạng thái PENDING.',
+        error: 'Khung khám này đã có một yêu cầu đổi lịch đang chờ xử lý.',
       };
     }
 
@@ -1273,7 +1282,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           timestamp: ts,
           actorRole: 'DOCTOR',
           actorName: doctor?.fullName || 'Bác sĩ',
-          action: 'Tạo yêu cầu đổi lịch (PENDING)',
+          action: 'Tạo yêu cầu đổi lịch',
           detail: `Đề xuất chuyển khung ${formatDateVN(slot.date)} (${slot.startTime} - ${slot.endTime}) sang ${formatDateVN(proposedDate)} (${proposedStartTime} - ${proposedEndTime}). Lý do: ${reason.trim()}.`,
         },
         {
@@ -1309,7 +1318,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }));
 
     showToast(
-      `Đã gửi yêu cầu đổi lịch ${reqCode} (PENDING). Khung cũ đã tạm ngừng nhận đặt mới.`
+      `Đã gửi yêu cầu đổi lịch ${reqCode}. Khung cũ đã tạm ngừng nhận đặt mới.`
     );
     return { ok: true, request: newRequest };
   };
@@ -1625,7 +1634,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   id: `ev-${Date.now()}`,
                   timestamp: ts,
                   actor: `${currentStaff.fullName} (Nhân viên điều phối)`,
-                  action: 'Hủy lịch theo yêu cầu bệnh nhân (CANCELLED)',
+                  action: 'Hủy lịch theo yêu cầu bệnh nhân',
                   detail: `${cancelDesc}. Hoàn trả 1 chỗ về khung gốc.`,
                   tone: 'error',
                 },
@@ -1671,7 +1680,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
               timestamp: ts,
               actorRole: 'SYSTEM' as const,
               actorName: 'Hệ thống MedCare',
-              action: 'Hoàn tất yêu cầu đổi lịch (COMPLETED)',
+              action: 'Hoàn tất yêu cầu đổi lịch',
               detail:
                 'Toàn bộ bệnh nhân bị ảnh hưởng đã được liên hệ và xử lý xong. Khung cũ đã đóng và gỡ trạng thái chờ.',
             },
@@ -1726,7 +1735,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
     showToast(
       allResolved
-        ? `Đã xử lý xong toàn bộ bệnh nhân! Yêu cầu ${req.code} chuyển sang COMPLETED.`
+        ? `Đã xử lý xong toàn bộ bệnh nhân! Yêu cầu ${req.code} đã hoàn tất.`
         : `Đã cập nhật kết quả liên hệ cho ${apt.patientName} (${doctor?.code || ''}).`
     );
     return { ok: true };
@@ -1738,7 +1747,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const req = state.rescheduleRequests.find((r) => r.id === requestId);
     if (!req) return { ok: false, error: 'Không tìm thấy yêu cầu.' };
     if (req.status !== 'PENDING') {
-      return { ok: false, error: 'Yêu cầu không ở trạng thái PENDING.' };
+      return { ok: false, error: 'Yêu cầu không ở trạng thái chờ xử lý.' };
     }
     if (req.affectedPatients.some((p) => p.contactStatus === 'NOT_CONTACTED')) {
       return {
@@ -1836,7 +1845,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   timestamp: ts,
                   actorRole: 'STAFF',
                   actorName: currentStaff.fullName,
-                  action: 'Phê duyệt & Hoàn tất đổi lịch (COMPLETED)',
+                  action: 'Phê duyệt & Hoàn tất đổi lịch',
                   detail: `Đã đóng khung cũ và mở khung mới ${formatDateVN(req.proposedDate)} (${req.proposedStartTime} - ${req.proposedEndTime}).`,
                 },
               ],
@@ -1859,7 +1868,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       ],
     }));
 
-    showToast(`Đã hoàn tất yêu cầu đổi lịch ${req.code} (COMPLETED).`);
+    showToast(`Đã hoàn tất yêu cầu đổi lịch ${req.code}.`);
     return { ok: true };
   };
 
@@ -1873,7 +1882,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const req = state.rescheduleRequests.find((r) => r.id === requestId);
     if (!req) return { ok: false, error: 'Không tìm thấy yêu cầu.' };
     if (req.status !== 'PENDING') {
-      return { ok: false, error: 'Chỉ có thể từ chối yêu cầu đang ở trạng thái PENDING.' };
+      return { ok: false, error: 'Chỉ có thể từ chối yêu cầu đang ở trạng thái chờ xử lý.' };
     }
     const alreadyHandledSome = req.affectedPatients.some(
       (p) => p.contactStatus !== 'NOT_CONTACTED'
@@ -1909,7 +1918,7 @@ export const ClinicProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                   timestamp: ts,
                   actorRole: 'STAFF',
                   actorName: currentStaff.fullName,
-                  action: 'Từ chối yêu cầu đổi lịch (REJECTED)',
+                  action: 'Từ chối yêu cầu đổi lịch',
                   detail: `Lý do: ${cleanReason}. Hệ thống giữ nguyên các lịch đã đặt và mở lại tiếp nhận cho khung cũ.`,
                 },
               ],

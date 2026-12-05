@@ -122,7 +122,6 @@ export const BookingPage: React.FC = () => {
           <span className="inline-flex items-center gap-1.5 font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">
             <span className="material-symbols-outlined text-[16px]">calendar_month</span>
             <span>Đặt lịch khám trực tuyến</span>
-            <span className="material-symbols-outlined text-[15px] text-emerald-700">verified</span>
           </span>
           <h1 className="font-headline-md text-headline-md text-on-surface mt-0.5">
             Chọn Chuyên khoa, Bác sĩ &amp; Khung giờ khám
@@ -194,7 +193,7 @@ export const BookingPage: React.FC = () => {
             <span className="w-5 h-5 rounded-full bg-primary text-on-primary text-[11px] font-bold flex items-center justify-center">
               3
             </span>
-            <span>Ngày khám (dd/mm/yyyy)</span>
+            <span>Ngày khám</span>
           </label>
           <DateInput
             min={TODAY_DATE}
@@ -365,7 +364,7 @@ export const BookingPage: React.FC = () => {
                                     </span>
                                   ) : isClosed ? (
                                     <span className="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-[10px] font-bold">
-                                      CLOSED
+                                      Đã đóng
                                     </span>
                                   ) : isPast ? (
                                     <span className="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-[10px] font-bold">

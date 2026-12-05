@@ -368,7 +368,7 @@ const PATIENT_ROUTES: readonly PatientRoute[] = [
   'appointment-detail',
   'profile',
 ];
-const DOCTOR_ROUTES: readonly DoctorRoute[] = ['doctor-schedule', 'doctor-requests'];
+const DOCTOR_ROUTES: readonly DoctorRoute[] = ['doctor-schedule', 'doctor-requests', 'profile'];
 const STAFF_ROUTES: readonly StaffRoute[] = [
   'reception',
   'reschedule-requests',
@@ -376,6 +376,7 @@ const STAFF_ROUTES: readonly StaffRoute[] = [
   'doctors-schedule',
   'slot-management',
   'specialties-rooms',
+  'profile',
 ];
 
 export function isRouteAllowedForRole(role: UserRole, route: AppRoute): boolean {

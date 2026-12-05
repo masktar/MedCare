@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { useClinic } from '../context/ClinicContext';
-import { CLINIC_LOGO_URL } from '../data/seedData';
 import { formatDateVN } from '../services/scheduleRules';
-import { AppRoute, UserRole } from '../types/clinic';
+import { AppRoute } from '../types/clinic';
 import { Avatar } from './Avatar';
 
 interface NavGroup {
@@ -23,7 +22,6 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
     notifications,
     navigate,
     logout,
-    switchPortalRole,
     markAllNotificationsRead,
   } = useClinic();
 
@@ -69,7 +67,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
     {
       title: 'Tiếp nhận & Điều phối',
       items: [
-        { route: 'reception', label: 'Bàn Tiếp nhận & Check-in', icon: 'check_circle' },
+        { route: 'reception', label: 'Bàn Tiếp nhận người bệnh', icon: 'check_circle' },
         {
           route: 'reschedule-requests',
           label: 'Yêu cầu đổi lịch BS',
@@ -124,14 +122,6 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
     setMobileMenuOpen(false);
   };
 
-  const otherRoles: { role: UserRole; label: string; icon: string }[] = (
-    [
-      { role: 'PATIENT', label: 'Phân hệ Người bệnh', icon: 'personal_injury' },
-      { role: 'DOCTOR', label: 'Phân hệ Bác sĩ', icon: 'stethoscope' },
-      { role: 'STAFF', label: 'Phân hệ Nhân viên', icon: 'admin_panel_settings' },
-    ] as const
-  ).filter((item) => item.role !== activeRole);
-
   return (
     <div className="min-h-screen bg-surface text-on-surface">
       {/* Mobile Drawer Backdrop */}
@@ -158,7 +148,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
                 MedCare
               </span>
               <span className="font-label-sm text-label-sm text-on-surface-variant">
-                Clinical Systems
+                Hệ thống Phòng khám
               </span>
             </div>
           </div>
@@ -234,15 +224,6 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
             >
               <span className="material-symbols-outlined">menu</span>
             </button>
-            <img
-              src={CLINIC_LOGO_URL}
-              alt="MedCare Clinic Logo"
-              referrerPolicy="no-referrer"
-              className="h-8 w-8 rounded-lg object-contain shrink-0 bg-primary-fixed/40"
-              onError={(e) => {
-                (e.currentTarget as HTMLImageElement).style.display = 'none';
-              }}
-            />
             <span className="font-title-md text-title-md text-on-surface font-semibold truncate">
               Phòng Khám Đa Khoa MedCare
             </span>
@@ -393,37 +374,19 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
                           : currentStaff.roleTitle}
                     </p>
                   </div>
-                  {activeRole === 'PATIENT' && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setProfileMenuOpen(false);
-                        navigate('profile');
-                      }}
-                      className="w-full text-left px-4 py-2.5 flex items-center gap-2.5 hover:bg-surface-container-low text-body-md text-on-surface"
-                    >
-                      <span className="material-symbols-outlined text-[18px] text-primary">
-                        person
-                      </span>
-                      <span>Hồ sơ cá nhân</span>
-                    </button>
-                  )}
-                  {otherRoles.map((opt) => (
-                    <button
-                      key={opt.role}
-                      type="button"
-                      onClick={() => {
-                        setProfileMenuOpen(false);
-                        switchPortalRole(opt.role);
-                      }}
-                      className="w-full text-left px-4 py-2.5 flex items-center gap-2.5 hover:bg-surface-container-low text-body-md text-on-surface"
-                    >
-                      <span className="material-symbols-outlined text-[18px] text-secondary">
-                        {opt.icon}
-                      </span>
-                      <span>Chuyển sang {opt.label}</span>
-                    </button>
-                  ))}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setProfileMenuOpen(false);
+                      navigate('profile');
+                    }}
+                    className="w-full text-left px-4 py-2.5 flex items-center gap-2.5 hover:bg-surface-container-low text-body-md text-on-surface"
+                  >
+                    <span className="material-symbols-outlined text-[18px] text-primary">
+                      person
+                    </span>
+                    <span>Xem tài khoản</span>
+                  </button>
                   <button
                     type="button"
                     onClick={() => {

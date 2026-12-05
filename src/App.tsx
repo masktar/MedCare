@@ -49,6 +49,8 @@ const AppRouter: React.FC = () => {
       switch (activeRoute) {
         case 'doctor-requests':
           return <DoctorPortalSchedulePage initialTab="requests" />;
+        case 'profile':
+          return <ProfilePage />;
         case 'doctor-schedule':
         default:
           return <DoctorPortalSchedulePage initialTab="schedule" />;
@@ -72,6 +74,8 @@ const AppRouter: React.FC = () => {
         return <SlotManagementPage />;
       case 'specialties-rooms':
         return <SpecialtiesRoomsPage />;
+      case 'profile':
+        return <ProfilePage />;
       default:
         return <ReceptionCheckInPage />;
     }
